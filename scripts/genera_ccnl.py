@@ -25,6 +25,16 @@ TOG_JS = ("<script>document.querySelectorAll('.tog button').forEach(b=>b.onclick
           ".forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('[data-m]').forEach(t=>t.textContent=t.dataset[b.dataset.p])})</script>")
 
 
+def titolo_corto(t):
+    """Title entro 60 caratteri: toglie "CCNL ", poi "livello ", poi la sigla tra parentesi."""
+    for a, b in (("CCNL ", ""), ("livello ", "")):
+        if len(t) > 60:
+            t = t.replace(a, b, 1)
+    if len(t) > 60:
+        t = re.sub(r" \(ex [^)]*\)", "", t, count=1)
+    return t
+
+
 def eur(x, dec=False):
     if dec:
         return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -103,9 +113,9 @@ def pagina_livello(c, i):
     a = N.annuo(mn * mens)
     nm, tr = N.mensile(mn, mens), N.tredicesima(mn)
     lv = f"livello {lab}" if not lab.lower().startswith(("quadro", "dirig")) else lab
-    title = f"Stipendio netto CCNL {br} {lv} 2026: {eur(nm)} €"
-    desc = (f"CCNL {br}, {lv}: minimo {eur(mn, True)} € lordi al mese a tempo pieno: retribuzione netta di circa {eur(nm)} € in busta nel 2026. "
-            f"Netto annuo, tredicesima e calcolo con IRPEF e INPS.")
+    title = titolo_corto(f"Stipendio netto CCNL {br} {lv} 2026: {eur(nm)} €")
+    desc = (f"CCNL {br}, {lv}: minimo {eur(mn, True)} € lordi, circa {eur(nm)} € netti al mese nel 2026. "
+            f"Netto annuo, tredicesima, IRPEF e INPS.")
     q14 = (f' La <a href="/quattordicesima-netta/#{c["slug"]}">quattordicesima di luglio</a> ha un importo simile.' if mens >= 14 else "")
     faq = [
         (f"Quanto si prende netto al {lv} del CCNL {br}?",
