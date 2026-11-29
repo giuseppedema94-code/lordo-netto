@@ -105,3 +105,12 @@ Fatto (direttamente su main, script main/scripts/bonus.py e colf.py aggiornati):
 - /bonus-isee/: title "Bonus ISEE 2026: assegno unico, nido e nuovi nati" (49).
 - /costo-colf-badante/: title "Costo colf e badante 2026: calcolo e contributi INPS" (52).
 - lastmod in sitemap per le due pagine; inviate a IndexNow (200).
+
+## 2026-11-29
+Ricerche (WebSearch, 13 query + site:): stipendioccnl.it ancora assente in tutte; site: 0 risultati (operatore non filtra). Concorrenti stabili: pmi.it, money.it, quotidiano.net, fiscoetasse, partitaiva, lexplain, stipendionettocalcolatore, nettostipendio, omnicalculator, quifinanza; colf: money.it, sum.money, leggeinchiaro, informazionefiscale; infermiere: randstad, money.it, nettocalc; TFR/NASpI: money.it, pmi.it, centrofiscale, tuttocalcolato, dipendenti.it.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Turismo, Metalmeccanici A1 e B1, calcolo TFR, costo colf: dati strutturati validi; description oltre 160 caratteri sulle pagine livello. Scansione di tutte le pagine: 188 description oltre 160 e 78 title oltre 60.
+
+Fatto (direttamente su main; sorgenti ancora indietro, build da sorgenti non eseguita):
+- Pagine livello (169): description accorciata ("CCNL X, livello Y: minimo … € lordi, circa … € netti al mese nel 2026. …", max 150) e title entro 60 caratteri (tolti "CCNL ", poi "livello ", poi la sigla "(ex …)" se serve). Numeri invariati. Nuovo scripts/meta_livelli.py; stesse regole in genera_ccnl.py per i CCNL futuri. lastmod in sitemap, IndexNow.
+- Restano lunghi title/description delle pagine comporto, prova, preavviso e ferie (generate da comporto.py, prova.py, preavviso.py, ferie.py): da fare.
