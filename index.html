@@ -555,9 +555,10 @@ footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
               <p class="hint" id="ral-hint">Parte dal minimo del CCNL: sostituiscilo con il tuo importo, superminimo incluso.</p>
             </div>
             <div class="f full" id="box-netto" hidden>
-              <label for="nettoTarget">Netto in busta desiderato</label>
-              <div class="ctl big" data-u="€/mese"><input id="nettoTarget" type="text" inputmode="decimal" value="1800"></div>
-              <p class="hint">Netto di una busta ordinaria, senza tredicesima.</p>
+              <label for="nettoTarget">Netto desiderato</label>
+              <div class="seg" role="radiogroup" aria-label="Netto al mese o all'anno" style="margin:0 0 8px"><button type="button" role="radio" id="np-m" aria-checked="true">Al mese</button><button type="button" role="radio" id="np-a" aria-checked="false">All'anno</button></div>
+              <div class="ctl big" id="nt-ctl" data-u="€/mese"><input id="nettoTarget" type="text" inputmode="decimal" value="1800"></div>
+              <p class="hint" id="nt-hint">Netto di una busta ordinaria, senza tredicesima.</p>
             </div>
             <div class="f full"><button type="button" class="lnk" id="mode-lnk">Conosci già il netto che vuoi? Parti dal netto</button></div>
           </div>
@@ -1271,6 +1272,14 @@ function costoAzienda(x,o){
   const tot=ral+(x.welf||0)+(x.rimb||0)+inps+inail+tfr+fp+san+sol+bp;
   return {ral,welf:x.welf||0,rimb:x.rimb||0,inps,inail,tfr,fp,san,sol,bp,tot};
 }
+let nettoPer="m";
+function lordoDaNettoAnnuo(t,o){ if(!(t>0)) return 0; let lo=0,hi=Math.max(1000,t*3); for(let k=0;k<60;k++){ const m=(lo+hi)/2; if(calcola({...o,ral:m}).netto<t) lo=m; else hi=m; } return Math.round((lo+hi)/2*100)/100; }
+function setNettoPer(v){ if(v===nettoPer) return; const cur=numv("nettoTarget")||0, mens=Number($("mens")?.value)||13;
+  nettoPer=v; $("np-m").setAttribute("aria-checked",v==="m"); $("np-a").setAttribute("aria-checked",v==="a");
+  $("nt-ctl").dataset.u=v==="a"?"€/anno":"€/mese";
+  $("nt-hint").textContent=v==="a"?"Netto di tutto l'anno, tredicesima e mensilità aggiuntive comprese.":"Netto di una busta ordinaria, senza tredicesima.";
+  if(cur>0){ $("nettoTarget").value=Math.round(v==="a"?cur*mens:cur/mens).toLocaleString("it-IT"); }
+  render(); }
 function lordoDaNetto(targetMese,o,mens){
   let lo=0,hi=1e6;
   for(let i=0;i<80;i++){const m=(lo+hi)/2;const n=bustaOrdinaria(calcola({...o,ral:m,mbo:0,pdr:0,mboTfrAmt:0,pdrTfrAmt:0}),o,mens).netM;if(n<targetMese)lo=m;else hi=m;}
@@ -1716,7 +1725,7 @@ function render(){
       ?`× ${mens} mensilità = RAL ${eur(ral)}. Superminimo e scatti inclusi.`
       :(daCcnl?"È il minimo del CCNL: sostituiscilo con la tua RAL, superminimo incluso.":`Pari a ${eur(ral/mens,2)} lordi per ${mens} mensilità.`);
   } else {
-    ral=lordoDaNetto(numv("nettoTarget")||0,o,mens);
+    ral=nettoPer==="a"?lordoDaNettoAnnuo(numv("nettoTarget")||0,o):lordoDaNetto(numv("nettoTarget")||0,o,mens);
   }
   const x=calcola({...o,ral});
   const x0=(x.mbo||x.pdr)?calcola({...o,ral,mbo:0,pdr:0,mboTfrAmt:0,pdrTfrAmt:0}):x;
@@ -2146,7 +2155,7 @@ $("u-a").addEventListener("click",()=>setUnit("a"));
 $("u-m").addEventListener("click",()=>setUnit("m"));
 ["inps","tipo","addreg","addcom","coniuge","figli","nettoTarget","sanLav","sanDat","ind","rinn","indTfr","fpLav","fpDat","fpVol","fpTfr"].forEach(id=>$(id).addEventListener("input",render));
 $("f").addEventListener("submit",e=>e.preventDefault());
-$("mode-lnk").addEventListener("click",()=>setMode(mode==="ln"?"nl":"ln"));
+$("np-m").addEventListener("click",()=>setNettoPer("m")); $("np-a").addEventListener("click",()=>setNettoPer("a")); $("mode-lnk").addEventListener("click",()=>setMode(mode==="ln"?"nl":"ln"));
 $("tab-ln").addEventListener("click",()=>setMode("ln"));
 $("tab-nl").addEventListener("click",()=>setMode("nl"));
 // Condivisione del riepilogo come immagine o PDF
