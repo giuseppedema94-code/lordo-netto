@@ -2,6 +2,8 @@
 Dati in data/preavviso.json, ricavati dai testi dei CCNL (articolo e link in ogni voce). Idempotente."""
 import json, re, html as H
 from pathlib import Path
+import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
+from meta_corti import titolo, descrizione
 R = Path(__file__).resolve().parent.parent
 D = json.loads((R / "data/preavviso.json").read_text())
 tpl = (R / "tredicesima-netta/index.html").read_text()
@@ -27,8 +29,8 @@ righe_hub = []
 for slug, c in D.items():
     url = f"https://stipendioccnl.it/stipendio-netto/{slug}/preavviso/"
     breve = c["nome"].split(" (")[0]
-    title = f"Preavviso dimissioni e licenziamento CCNL {breve} 2026"
-    desc = f"Giorni di preavviso nel CCNL {c['nome']}: {c['sintesi']} secondo livello e anzianità, per dimissioni e licenziamento. Tabella con l'articolo del contratto."
+    title = titolo("Preavviso dimissioni e licenziamento", breve, "", "Preavviso dimissioni")
+    desc = descrizione([f"Giorni di preavviso nel CCNL {n}: {c['sintesi']} secondo livello e anzianità, per dimissioni e licenziamento. Tabella con l'articolo del contratto." for n in (c['nome'], breve)])
     t0 = c["tabelle"][0]
     faq = [(f"Quanti giorni di preavviso servono nel CCNL {breve}?", f"Dipende da livello e anzianità: {c['sintesi']}. " + c["note"].split(". ")[0] + "."),
            ("Cosa succede se non do il preavviso?", "L'azienda può trattenere dall'ultima busta paga l'indennità di mancato preavviso, pari alla retribuzione dei giorni non lavorati.")]

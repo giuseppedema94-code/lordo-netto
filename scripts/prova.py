@@ -2,6 +2,8 @@
 Dati in data/prova.json, ricavati dai testi dei CCNL (articolo e link in ogni voce). Idempotente."""
 import json, re, html as H
 from pathlib import Path
+import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
+from meta_corti import titolo, descrizione
 R = Path(__file__).resolve().parent.parent
 D = json.loads((R / "data/prova.json").read_text())
 tpl = (R / "tredicesima-netta/index.html").read_text()
@@ -28,8 +30,9 @@ for slug, c in D.items():
     url = f"https://stipendioccnl.it/stipendio-netto/{slug}/periodo-di-prova/"
     breve = c["nome"].split(" (")[0]
     first, last = c["righe"][0], c["righe"][-1]
-    title = f"Periodo di prova CCNL {breve} 2026: durata per livello"
-    desc = f"Periodo di prova nel CCNL {c['nome']}: {first[0]} {first[1]}, {last[0]} {last[1]}. Tabella per livello con l'articolo del contratto."
+    title = titolo("Periodo di prova", breve, ": durata per livello")
+    desc = descrizione([f"Periodo di prova nel CCNL {n}: {first[0]} {first[1]}, {last[0]} {last[1]}. Tabella per livello con l'articolo del contratto." for n in (c['nome'], breve)]
+                       + [f"Periodo di prova nel CCNL {breve}: durata massima per ogni livello, con tabella e articolo del contratto."])
     faq = [(f"Quanto dura il periodo di prova nel CCNL {breve}?", "; ".join(f"{a}: {b}" for a, b in c["righe"]) + "."),
            ("Durante la prova posso essere licenziato?", "Sì, ciascuna parte può chiudere il rapporto senza preavviso, ma ti spettano i giorni lavorati, il TFR e i ratei di tredicesima e ferie.")]
     tab = "".join(f"<tr><td>{e(a)}</td><td><b>{e(b)}</b></td></tr>" for a, b in c["righe"])

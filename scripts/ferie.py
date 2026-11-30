@@ -2,6 +2,8 @@
 Dati in data/ferie.json, ricavati dai testi dei CCNL (articolo e link in ogni voce). Idempotente."""
 import json, re, html as H
 from pathlib import Path
+import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
+from meta_corti import titolo, descrizione
 R = Path(__file__).resolve().parent.parent
 D = json.loads((R / "data/ferie.json").read_text())
 tpl = (R / "tredicesima-netta/index.html").read_text()
@@ -29,8 +31,8 @@ for slug, c in D.items():
     url = f"https://stipendioccnl.it/stipendio-netto/{slug}/ferie-permessi/"
     breve = c["nome"].split(" (")[0]
     first, last = c["righe"][0], c["righe"][-1]
-    title = f"Ferie e permessi CCNL {breve} 2026: giorni e ore ROL"
-    desc = f"Ferie e permessi nel CCNL {c['nome']}: {c['ferie']} di ferie e {c['permessi']} di permessi retribuiti all'anno. Tabella con l'articolo del contratto."
+    title = titolo("Ferie e permessi", breve, ": giorni e ore ROL")
+    desc = descrizione([f"Ferie e permessi nel CCNL {n}: {c['ferie']} di ferie e {c['permessi']} di permessi retribuiti all'anno. Tabella con l'articolo del contratto." for n in (c['nome'], breve)])
     faq = [(f"Quanti giorni di ferie e ore di permesso spettano nel CCNL {breve}?", "; ".join(f"{a}: {b}" for a, b in c["righe"]) + "."),
            ("Le ferie non godute si perdono?", "Le 4 settimane minime di legge vanno godute e non si possono pagare, salvo alla fine del rapporto. Le ferie e i permessi non goduti si pagano in busta paga quando il rapporto si chiude.")]
     tab = "".join(f"<tr><td>{e(a)}</td><td><b>{e(b)}</b></td></tr>" for a, b in c["righe"])

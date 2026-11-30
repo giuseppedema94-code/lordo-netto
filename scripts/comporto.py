@@ -2,6 +2,8 @@
 Dati in data/comporto.json, ricavati dai testi dei CCNL (articolo e link in ogni voce). Idempotente."""
 import json, re, html as H
 from pathlib import Path
+import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))
+from meta_corti import titolo, descrizione
 R = Path(__file__).resolve().parent.parent
 D = json.loads((R / "data/comporto.json").read_text())
 tpl = (R / "tredicesima-netta/index.html").read_text()
@@ -27,8 +29,8 @@ righe_hub = []
 for slug, c in D.items():
     url = f"https://stipendioccnl.it/stipendio-netto/{slug}/comporto-malattia/"
     breve = c["nome"].split(" (")[0]
-    title = f"Comporto malattia CCNL {breve} 2026: quanti giorni"
-    desc = f"Periodo di comporto per malattia nel CCNL {c['nome']}: {c['sintesi']} di conservazione del posto. Tabella con l'articolo del contratto."
+    title = titolo("Comporto malattia", breve, ": quanti giorni")
+    desc = descrizione([f"Periodo di comporto per malattia nel CCNL {n}: {c['sintesi']} di conservazione del posto. Tabella con l'articolo del contratto." for n in (c['nome'], breve)])
     t0 = c["tabelle"][0]
     faq = [(f"Quanto dura il comporto nel CCNL {breve}?", f"{c['sintesi'][0].upper()+c['sintesi'][1:]} di conservazione del posto. " + c["note"].split(". ")[0] + "."),
            ("Cosa succede quando finisce il comporto?", "L'azienda può licenziare per superamento del comporto, pagando preavviso e TFR. Prima della scadenza conviene chiedere l'aspettativa, se il CCNL la prevede.")]
