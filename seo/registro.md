@@ -114,3 +114,12 @@ claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Turismo, M
 Fatto (direttamente su main; sorgenti ancora indietro, build da sorgenti non eseguita):
 - Pagine livello (169): description accorciata ("CCNL X, livello Y: minimo … € lordi, circa … € netti al mese nel 2026. …", max 150) e title entro 60 caratteri (tolti "CCNL ", poi "livello ", poi la sigla "(ex …)" se serve). Numeri invariati. Nuovo scripts/meta_livelli.py; stesse regole in genera_ccnl.py per i CCNL futuri. lastmod in sitemap, IndexNow.
 - Restano lunghi title/description delle pagine comporto, prova, preavviso e ferie (generate da comporto.py, prova.py, preavviso.py, ferie.py): da fare.
+
+## 2026-11-30
+Ricerche (WebSearch, 15 query + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore non filtra). Concorrenti stabili: pmi.it, money.it, quotidiano.net, fiscoetasse, partitaiva, lexplain, stipendionettocalcolatore, nettostipendio, omnicalculator, quifinanza; nuove query "periodo di comporto commercio" (fiscoetasse, Regione Lombardia, Camere di commercio, senato.it, lexplain) e "giorni di preavviso dimissioni CCNL commercio" (lexplain, money.it, skello, gigroup, leggeinchiaro): SERP deboli, adatte alle pagine comporto e preavviso.
+
+claude-seo (page_checks, parse_html) su home, preavviso Logistica, prova Colf: nessun problema. Scansione di tutte le pagine: restavano 23 pagine comporto/prova/preavviso/ferie con title oltre 60 o description oltre 160.
+
+Fatto (direttamente su main; sorgenti ancora indietro, build da sorgenti non eseguita):
+- Comporto, prova, preavviso, ferie (25 pagine): title entro 60 e description entro 160 con varianti più corte (nome breve del CCNL, "Logistica" al posto del nome intero, frase finale abbreviata). Nuovo scripts/meta_corti.py usato dai quattro script. Numeri e tabelle invariati. Ora tutte le pagine del sito rispettano i limiti.
+- Rigenerando le pagine, le 6 pagine comporto hanno ricevuto il blocco "Altri contratti" (link_ccnl.py) e le pagine CCNL il link al proprio comporto, che mancava. lastmod in sitemap, IndexNow (200, 30 URL).
