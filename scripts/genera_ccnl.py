@@ -185,15 +185,20 @@ def pagina_ccnl(c):
     title = f"Stipendio netto {br} 2026: tutti i livelli"
     desc = (f"CCNL {br} 2026: minimi, RAL e netto in busta di tutti i livelli, da {eur(nets[lo])} € a {eur(nets[hi])} € netti al mese. "
             f"Con {mens_txt(mens)} mensilità.")
+    uno = len(nets) == 1  # un solo livello (es. dirigenti): niente "da X a X"
+    if uno:
+        desc = f"CCNL {br} 2026: minimo, RAL e netto in busta, circa {eur(nets[0])} € netti al mese. Con {mens_txt(mens)} mensilità."
     faq = [
         (f"Quanto si prende netto con il CCNL {br} nel 2026?",
          f"Con i minimi in vigore il netto in busta va da circa {eur(nets[lo])} € al mese ({c['livelli'][lo][0]}) a circa {eur(nets[hi])} € "
-         f"({c['livelli'][hi][0]}), in una busta ordinaria senza familiari a carico."),
+         f"({c['livelli'][hi][0]}), in una busta ordinaria senza familiari a carico."
+         if not uno else f"Con il minimo in vigore il netto è di circa {eur(nets[0])} € al mese, in una busta ordinaria senza familiari a carico."),
         (f"Quante mensilità prevede il CCNL {br}?",
          f"Il contratto prevede {mens_txt(mens)} mensilità: la RAL minima è il minimo mensile moltiplicato per il numero di mensilità."),
         (f"Quanto è la tredicesima netta con il CCNL {br}?",
-         f"Con i minimi 2026 va da circa {eur(min(trs))} € a {eur(max(trs))} € netti, per un anno intero di lavoro. Gli importi livello per livello sono nella "
-         f'<a href="/tredicesima-netta/#{c["slug"]}">tabella della tredicesima netta</a>.'),
+         (f"Con i minimi 2026 va da circa {eur(min(trs))} € a {eur(max(trs))} € netti, per un anno intero di lavoro. Gli importi livello per livello sono nella "
+          if not uno else f"Con il minimo 2026 è di circa {eur(trs[0])} € netti, per un anno intero di lavoro. L'importo è anche nella ")
+         + f'<a href="/tredicesima-netta/#{c["slug"]}">tabella della tredicesima netta</a>.'),
         ("Il netto indicato comprende scatti e superminimo?",
          "No: è calcolato sul minimo contrattuale. Scatti di anzianità, superminimo, straordinari e addizionali del tuo comune lo cambiano; puoi inserirli nel calcolatore."),
     ]

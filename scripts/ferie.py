@@ -63,8 +63,8 @@ desc = "Giorni di ferie e ore di permessi retribuiti (ROL ed ex festività) nei 
 faq = [("Quante ferie spettano per legge?", "Almeno 4 settimane all'anno (art. 10 D.Lgs. 66/2003); il CCNL può darne di più."),
        ("Cosa sono ROL ed ex festività?", "Sono ore di permesso retribuito: i ROL nascono dalla riduzione dell'orario annuo, le ex festività sostituiscono quattro festività abolite nel 1977. Le ore le stabilisce il CCNL.")]
 main = ('<main class="w"><div class="crumb">Ferie e permessi</div><h1>Ferie e permessi: quanti ne spettano in ogni CCNL</h1>'
-        '<p class="lead">Per legge spettano almeno 4 settimane di ferie all’anno. Il resto (giorni in più, ROL, ex festività) lo stabilisce il contratto collettivo. Valori per un anno intero con orario a tempo pieno.</p>'
-        '<table><thead><tr><th>CCNL</th><th>Ferie all’anno</th><th>Permessi retribuiti</th></tr></thead><tbody>' + "".join(righe_hub) + "</tbody></table>"
+        '<p class="lead">Per legge spettano almeno 4 settimane di ferie all\'anno. Il resto (giorni in più, ROL, ex festività) lo stabilisce il contratto collettivo. Valori per un anno intero con orario a tempo pieno.</p>'
+        '<table><thead><tr><th>CCNL</th><th>Ferie all\'anno</th><th>Permessi retribuiti</th></tr></thead><tbody>' + "".join(righe_hub) + "</tbody></table>"
         + COMUNE + "<h2>Domande frequenti</h2>" + "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq) + "</main>")
 out = R / "ferie-permessi"; out.mkdir(exist_ok=True)
 (out / "index.html").write_text(head(url, title, desc, [("Home", "https://stipendioccnl.it/"), ("Ferie e permessi", url)], faq) + main + TAIL)

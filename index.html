@@ -752,7 +752,7 @@ footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
             <div class="fields">
               <div class="f full sub">
                 <label class="sw"><input type="checkbox" id="rinnOn"><span class="tr" aria-hidden="true"></span><span>Detassazione degli aumenti da rinnovo</span></label>
-                <p class="hint">Cambia solo le tasse, non il lordo: gli aumenti dei rinnovi firmati tra 2024 e 2026 pagati nel 2026 hanno l'imposta al 5% invece di IRPEF e addizionali, se il reddito di lavoro dell'anno precedente (2025) non supera 33.000 € (L. 199/2025, circ. AdE 2/E 2026).</p>
+                <p class="hint">Il lordo resta uguale, cambiano le tasse. Gli aumenti dei rinnovi firmati tra 2024 e 2026 pagati nel 2026 hanno l'imposta al 5% invece di IRPEF e addizionali, se il reddito di lavoro dell'anno precedente (2025) non supera 33.000 € (L. 199/2025, circ. AdE 2/E 2026).</p>
               </div>
               <div class="f full" id="rinn-row" hidden>
                 <label for="rinn">Aumento rispetto al minimo prima del rinnovo</label>
@@ -1615,8 +1615,8 @@ function consigli(o,ral,x){
     if(rec){
       const costo=c0.netto-rec.cv.netto;
       T.push({k:"ok",c:"rientro",t:`Versa ${eur(rec.v)} in più al fondo pensione: ti costano molto meno`,
-        d:`Il versamento si deduce dal reddito, che così scende sotto una soglia e ti fa recuperare ${joinIt(rec.why)}. `+(costo<=0?`Risultato: metti da parte ${eur(rec.v)} per la pensione e il netto annuo sale pure di <span class="k">${eur(-costo)}</span>.`
-          :`Risultato: metti da parte ${eur(rec.v)} per la pensione, ma il netto annuo cala solo di <span class="k">${eur(costo)}</span>.`)});
+        d:`Il versamento si deduce dal reddito, che così scende sotto una soglia e ti fa recuperare ${joinIt(rec.why)}. `+(costo<=0?`Così metti da parte ${eur(rec.v)} per la pensione e il netto annuo sale pure di <span class="k">${eur(-costo)}</span>.`
+          :`Così metti da parte ${eur(rec.v)} per la pensione, e il netto annuo cala solo di <span class="k">${eur(costo)}</span>.`)});
     }
     const cm=C({fpVol:(o.fpVol||0)+margine}), costo=c0.netto-cm.netto, risp=margine-costo;
     const pp=x.baseTfr>0&&$("fpLavU").value==="p"?` (cioè <span class="k">${fmtIt(Math.ceil(margine/x.baseTfr*1000)/10)} punti percentuali</span> in più sulla tua quota)`:"";
@@ -1631,7 +1631,7 @@ function consigli(o,ral,x){
     const c00=C({fringe:0}), cs=C({fringe:x.fringeSoglia}), cf=C({});
     const tasse=c00.netto-cf.netto, guad=(cs.netto+x.fringeSoglia)-(cf.netto+x.fringe);
     T.push({k:"warn",c:"fringeko",i:"🎁",t:`Hai superato la soglia dei fringe benefit: paghi circa ${eur(tasse)} tra tasse e contributi`,
-      d:`Oltre ${eur(x.fringeSoglia)} non si tassa solo la parte in più, ma tutti i ${eur(x.fringe)} ricevuti. `+(guad>0?`Restando entro la soglia avresti <span class="k">${eur(guad)}</span> in più l'anno: chiedi di spostare l'eccedenza in welfare, rimborsi o sull'anno prossimo.`:"")});
+      d:`Oltre ${eur(x.fringeSoglia)} si tassano tutti i ${eur(x.fringe)} ricevuti, compresa la parte sotto la soglia. `+(guad>0?`Restando entro la soglia avresti <span class="k">${eur(guad)}</span> in più l'anno: chiedi di spostare l'eccedenza in welfare, rimborsi o sull'anno prossimo.`:"")});
   } else if(x.fringe>0){
     T.push({k:"info",c:"fringe",i:"🎁",t:`Puoi ricevere ancora ${eur(x.fringeSoglia-x.fringe)} di fringe benefit senza tasse`,
       d:"Buoni spesa o carburante, rimborso di bollette, affitto o interessi del mutuo: fino alla soglia non paghi né tasse né contributi."});

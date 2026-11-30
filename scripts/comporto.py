@@ -23,7 +23,7 @@ COMUNE = ("<h2>Regole che valgono sempre</h2><ul>"
           "<li>Il comporto vale solo dopo il periodo di prova.</li>"
           "<li>Gli infortuni sul lavoro e le malattie professionali seguono regole diverse.</li>"
           "<li>Per chi ha una disabilità i giudici chiedono spesso un comporto più lungo o un calcolo diverso: in questo caso rivolgiti a un sindacato o a un legale.</li>"
-          "<li>Superato il comporto, l’azienda può licenziare ma deve pagare preavviso e TFR.</li></ul>")
+          "<li>Superato il comporto, l'azienda può licenziare ma deve pagare preavviso e TFR.</li></ul>")
 urls = []
 righe_hub = []
 for slug, c in D.items():
@@ -39,7 +39,7 @@ for slug, c in D.items():
         tabs += f"<h2>{e(t['titolo'])}</h2><table><thead><tr>" + "".join(f"<th>{e(x)}</th>" for x in t["cols"]) + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{e(x)}</td>" for x in r) + "</tr>" for r in t["righe"]) + "</tbody></table>"
     main = (f'<main class="w"><div class="crumb"><a href="/stipendio-netto/">Stipendi per CCNL</a> › <a href="/stipendio-netto/{slug}/">{e(breve)}</a> › Comporto malattia</div>'
             f"<h1>Comporto per malattia nel CCNL {e(c['nome'])}</h1>"
-            f'<p class="lead">Periodo di comporto, cioè di conservazione del posto durante la malattia: <b>{e(c["sintesi"])}</b>. Superato questo limite l’azienda può licenziare.</p>' + tabs +
+            f'<p class="lead">Periodo di comporto, cioè di conservazione del posto durante la malattia: <b>{e(c["sintesi"])}</b>. Superato questo limite l\'azienda può licenziare.</p>' + tabs +
             f'<p class="note">{e(c["note"])} Fonte: <a href="{H.escape(c["url"])}" rel="noopener">{e(c["fonte"])}</a>.</p>'
             + COMUNE +
             f'<p>Quanto prendi in malattia? Parti dallo stipendio del tuo livello: <a href="/stipendio-netto/{slug}/">stipendio netto CCNL {e(breve)}</a>. '
