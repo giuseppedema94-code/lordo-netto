@@ -100,37 +100,37 @@
   "breve": "Vigilanza privata",
   "nome": "Vigilanza privata – Guardie particolari giurate",
   "mens": 14,
-  "fonte": "Minimi dal 1° aprile 2026 (CCNL 30/5/2023 e accordo 16/2/2024), paga base conglobata",
+  "fonte": "Minimi dal 1° dicembre 2026 (CCNL 30/5/2023 e accordo 16/2/2024), paga base conglobata",
   "fonte_url": "https://www.filcams.cgil.it/media/ccnl_vigilanza_sintesi_accordo",
   "fonte_nome": "Filcams-Cgil, sintesi dell'accordo",
   "livelli": [
    [
     "Quadro",
-    2319.03
+    2434.74
    ],
    [
     "1",
-    1992.6
+    2086.89
    ],
    [
     "2",
-    1860.38
+    1946.09
    ],
    [
     "3",
-    1651.31
+    1723.31
    ],
    [
     "4",
-    1468.88
+    1528.88
    ],
    [
     "5",
-    1393.87
+    1450.44
    ],
    [
     "6",
-    1293.87
+    1350.44
    ]
   ],
   "periodi": [
@@ -148,7 +148,6 @@
    },
    {
     "label": "Dic 2026",
-    "fut": true,
     "minimi": [
      2434.74,
      2086.89,
@@ -161,7 +160,7 @@
    }
   ],
   "def": 4,
-  "note": "Il netto è sul minimo senza anzianità: scatti, notturni, festivi e turni lo alzano, spesso di molto. Gli importi sono quelli del CCNL 30/5/2023 firmato da Filcams, Fisascat e Uiltucs, il cui rinnovo è in trattativa. Il CCNL Anpit-Cisal è un contratto diverso, con tabelle proprie. Dal 1° dicembre 2026 scatta l'ultima tranche di aumento."
+  "note": "Il netto è sul minimo senza anzianità: scatti, notturni, festivi e turni lo alzano, spesso di molto. Gli importi sono quelli del CCNL 30/5/2023 firmato da Filcams, Fisascat e Uiltucs, il cui rinnovo è in trattativa. Il CCNL Anpit-Cisal è un contratto diverso, con tabelle proprie. Dal 1° dicembre 2026 è in vigore l'ultima tranche di aumento."
  },
  {
   "key": "fiduciari",
@@ -169,29 +168,29 @@
   "breve": "Servizi fiduciari",
   "nome": "Vigilanza privata – Servizi fiduciari (portierato, reception, controllo accessi)",
   "mens": 14,
-  "fonte": "Minimi dal 1° aprile 2026 (CCNL 30/5/2023 e accordo 16/2/2024), paga base conglobata",
+  "fonte": "Minimi dal 1° dicembre 2026 (CCNL 30/5/2023 e accordo 16/2/2024), paga base conglobata",
   "fonte_url": "https://www.filcams.cgil.it/media/ccnl_vigilanza_sintesi_accordo",
   "fonte_nome": "Filcams-Cgil, sintesi dell'accordo",
   "livelli": [
    [
     "A",
-    2003.05
+    2032.24
    ],
    [
     "B",
-    1822.65
+    1849.18
    ],
    [
     "C",
-    1534.0
+    1556.29
    ],
    [
     "D",
-    1281.43
+    1300.0
    ],
    [
     "E",
-    1188.57
+    1207.14
    ]
   ],
   "periodi": [
@@ -207,7 +206,6 @@
    },
    {
     "label": "Dic 2026",
-    "fut": true,
     "minimi": [
      2032.24,
      1849.18,
@@ -218,7 +216,7 @@
    }
   ],
   "def": 3,
-  "note": "Il livello E è quello di ingresso: il contratto fissa un tempo massimo prima del passaggio al D. La quattordicesima c'è dal 2024. Turni, notturni e festivi alzano il netto. Gli importi sono quelli del CCNL 30/5/2023 (Filcams, Fisascat, Uiltucs), il cui rinnovo è in trattativa. Dal 1° dicembre 2026 scatta l'ultima tranche di aumento."
+  "note": "Il livello E è quello di ingresso: il contratto fissa un tempo massimo prima del passaggio al D. La quattordicesima c'è dal 2024. Turni, notturni e festivi alzano il netto. Gli importi sono quelli del CCNL 30/5/2023 (Filcams, Fisascat, Uiltucs), il cui rinnovo è in trattativa. Dal 1° dicembre 2026 è in vigore l'ultima tranche di aumento."
  },
  {
   "key": "uneba",
