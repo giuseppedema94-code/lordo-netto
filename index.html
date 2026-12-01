@@ -999,6 +999,7 @@ footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
       <div>
         <h3>Ultime modifiche</h3>
         <ol class="log">
+          <li><time datetime="2026-12-01">01/12/2026</time> Straordinari in part-time: la paga oraria ora è quella del tempo pieno. Netto a lordo con 13ª e 14ª a ratei: la RAL ora corrisponde al netto mensile chiesto. Tessile, livello 1: aumenti fissi di 90,32 € (1.560 € da gennaio 2027, ipotesi di accordo dell'11/11/2024). Servizi ambientali, A2s da gennaio 2027: 3.000,25 € (tabelle del Ministero del Lavoro).</li>
           <li><time datetime="2026-12-01">01/12/2026</time> Studi professionali: minimi dal 1° dicembre 2026 con la quarta tranche del rinnovo (20 € al livello 3, tabelle Confprofessioni).</li>
           <li><time datetime="2026-11-21">21/11/2026</time> Massimale contributivo: ora riduce anche la quota IVS a carico dell'azienda nel costo azienda (23,81%) e non è più applicato due volte all'1% aggiuntivo sulla 13ª/14ª.</li>
           <li><time datetime="2026-11-20">20/11/2026</time> Logistica: tranche di giugno 2027 corretta (10 € di tabellare riparametrato più la terza quota dell'EPA, verbale di rinnovo del 6/12/2024).</li>
@@ -1448,7 +1449,7 @@ function setManual(on){
    steps: [mese da cui vale, aumento cumulato al livello di riferimento]; r: coefficiente per livello (o funzione del minimo) */
 const RINNOVI={
   commercio:{firma:"22/3/2024",steps:[[1,135],[11,170]],r:[60.76,54.74,47.35,40.47,35,31.62,28.39,24.31].map(v=>v/35)},
-  tessile:{firma:"11/11/2024",steps:[[1,152]],r:(m,i)=>(m-(i===0?51.65:0))/1938.95},
+  tessile:{firma:"11/11/2024",steps:[[1,152]],r:(m,i)=>i===9?180.64/152:(m-(i===0?51.65:0))/1938.95},
   alimentare:{firma:"1/3/2024",steps:[[1,230]],r:[1.679,1.4599,1.2044,1.0579,0.9463,0.8719,0.7975,0.7231]},
   gomma:{firma:"10/12/2025",steps:[[1,60]],r:m=>m/2021.12},
   metalmeccanici:{firma:"22/11/2025",steps:[[1,0.52097],[6,1.52097]],r:[69.89,68.25,61.14,56.99,53.17,49.64,48.61,47.59,42.91]},
@@ -1473,7 +1474,7 @@ const RINNOVI={
 /* Prossima tranche già fissata dal CCNL: data e aumento mensile per livello */
 const PROSSIMO={
   commercio:{d:"1/2/2027",inc:i=>RINNOVI.commercio.r[i]*40},
-  tessile:{d:"1/1/2027",inc:(i,m)=>RINNOVI.tessile.r(m,i)*48},
+  tessile:{d:"1/1/2027",inc:(i,m)=>i===9?90.32:RINNOVI.tessile.r(m,i)*48},
   alimentare:{d:"1/1/2027",inc:i=>RINNOVI.alimentare.r[i]*39},
   gomma:{d:"1/4/2027",inc:i=>[2571.98,2421.67,2284.61,2254.60,2226.26,2136.43,2081.12,1939.36,1849.43,1662.66][i]-CCNL.gomma.livelli[i][1]},
   metalmeccanici:{d:"1/6/2027",inc:i=>[78.32,76.49,68.51,63.86,59.58,55.64,54.47,53.33,48.08][i]},
@@ -1555,7 +1556,7 @@ function opts(){
   const tramRid=$("ccnl").value==="abicompl"?0.8:1; // contratto complementare: tabelle ridotte del 20%
 
   const o={mass:$("mass").checked,fis:FIS_CCNL.includes($("ccnl").value)?+$("fis").value:0,ebt:$("ccnl").value==="commercio"?0.0005:0,rimb:(numv("rimb")||0)*12,rimbTax:$("rimbTax").value==="1",tratt:(numv("tratt")||0)*12,fringe:numv("fringe")||0,fringeFigli:$("fringeFigli").value==="1",tram:tramOn&&TRAM[tramCity]?Math.round(TRAM[tramCity]*tramRid*100)/100:0,tramCity,addMode:"cassa",r25:numv("r25")||0,fsc:CREDITO.includes($("ccnl").value)?0.00067:0,sanLav:slp?0:sl,sanLavPct:slp?sl:0,sanDat:sdp?0:sd,sanDatPct:sdp?sd:0,ind:(numv("ind")||0)*(unit==="m"?12:1)+acc12(),indTfr:$("indTfr").value==="1",fpLavPct:$("fpLavU").value==="p"?numv("fpLav")||0:0,fpLavFix:$("fpLavU").value==="e"?numv("fpLav")||0:0,fpDatPct:$("fpDatU").value==="p"?numv("fpDat")||0:0,fpDatFix:$("fpDatU").value==="e"?numv("fpDat")||0:0,fpVol:numv("fpVol")||0,fpTfr:$("fpTfr").value==="1",inps:+$("inps").value,tipo:$("tipo").value,addreg:numv("addreg")||0,addcom:numv("addcom")||0,
-    ...bnRead(),impQ:+$("imp").value||1,extraBase:extraBase(),strRows:strRead(),caInps:numv("caInps")||0,caInail:numv("caInail")||0,caBp:numv("caBp")||0,caBpG:numv("caBpG")||0,caBpT:$("caBpT").value,strDiv:strDivisore(),strTur:["turismo","pubblici"].includes($("ccnl").value),mensN:+$("mens").value||13,rinnM:$("rinnOn").checked?numv("rinn")||0:0,rinn:!$("rinnOn").checked?0:(()=>{const au=rinnovoAuto(),pt=(numv("pt")||100)/100; return !$("rinn").dataset.touched&&au?au.a*pt:(numv("rinn")||0)*(+$("mens").value||12);})(),coniuge:$("coniuge").value==="1",figli:Math.max(0,Math.floor(numv("figli"))||0)};
+    ...bnRead(),impQ:+$("imp").value||1,extraBase:extraBase(),strRows:strRead(),caInps:numv("caInps")||0,caInail:numv("caInail")||0,caBp:numv("caBp")||0,caBpG:numv("caBpG")||0,caBpT:$("caBpT").value,strDiv:strDivisore()*((numv("pt")||100)/100),strTur:["turismo","pubblici"].includes($("ccnl").value),mensN:+$("mens").value||13,rinnM:$("rinnOn").checked?numv("rinn")||0:0,rinn:!$("rinnOn").checked?0:(()=>{const au=rinnovoAuto(),pt=(numv("pt")||100)/100; return !$("rinn").dataset.touched&&au?au.a*pt:(numv("rinn")||0)*(+$("mens").value||12);})(),coniuge:$("coniuge").value==="1",figli:Math.max(0,Math.floor(numv("figli"))||0)};
   if(selCom){ o.reg=selCom.reg; o.com=selCom.anno?selCom:{es:0,br:[[null,0]]}; }
   return o;
 }
@@ -1688,7 +1689,7 @@ function summaries(x,o){
   put("s-fam",fam.length?fam.join(" + "):"Nessuno",fam.length);
   { const div=strDivisore(), n=(o.strRows||[]).length, k=$("ccnl").value;
     $("str-h").textContent=!div?"Per i dirigenti l'orario non è fissato dal CCNL: straordinari e maggiorazioni di norma non spettano.":
-      `Paga oraria ${eur(x.strHr,2)}: retribuzione mensile${x.ind>0?" e indennità fisse":""} ÷ ${fmtIt(Math.round(div*100)/100)} ore${DIV[k]?" (divisore del CCNL)":""}. Percentuali precompilate dal CCNL${k==="metalmeccanici"?"":" (valori tipici: verifica sul tuo contratto)"}, modificabili. Non utili al TFR.`
+      `Paga oraria ${eur(x.strHr,2)}: retribuzione mensile${x.ind>0?" e indennità fisse":""} ÷ ${fmtIt(Math.round(o.strDiv*100)/100)} ore${DIV[k]?" (divisore del CCNL"+(o.strDiv<div-0.001?", in proporzione al part-time":"")+")":""}. Percentuali precompilate dal CCNL${k==="metalmeccanici"?"":" (valori tipici: verifica sul tuo contratto)"}, modificabili. Non utili al TFR.`
       +(!x.strNF?"":o.strTur?(x.tis>0?" Turismo e pubblici esercizi: +15% esentasse su notturno e straordinario festivo da gennaio a settembre 2026.":" Trattamento integrativo turismo: non spetta, reddito 2025 oltre 40.000 €.")
         :(x.strDet>0?" Notturno e festivo: imposta al 15% fino a 1.500 € nel 2026 (straordinario: tutto il compenso; maggiorazione: la percentuale).":" Imposta al 15% su notturno e festivo: non spetta, reddito 2025 oltre 40.000 €."));
     for(const r of document.querySelectorAll("#str-list .fr")){ const q=r._q; r.querySelector(".st-h").textContent=q?`${eur(x.strHr*q.ore*((q.s?1:0)+q.p/100))} lordi al mese`:""; }
@@ -1727,7 +1728,7 @@ function render(){
       ?`× ${mens} mensilità = RAL ${eur(ral)}. Superminimo e scatti inclusi.`
       :(daCcnl?"È il minimo del CCNL: sostituiscilo con la tua RAL, superminimo incluso.":`Pari a ${eur(ral/mens,2)} lordi per ${mens} mensilità.`);
   } else {
-    ral=nettoPer==="a"?lordoDaNettoAnnuo(numv("nettoTarget")||0,o):lordoDaNetto(numv("nettoTarget")||0,o,mens);
+    ral=nettoPer==="a"?lordoDaNettoAnnuo(numv("nettoTarget")||0,o):lordoDaNetto(numv("nettoTarget")||0,o,$("mensAgg").value==="r"&&mens>12?12:mens); // a ratei la busta è su 12 mensilità
   }
   const x=calcola({...o,ral});
   const x0=(x.mbo||x.pdr)?calcola({...o,ral,mbo:0,pdr:0,mboTfrAmt:0,pdrTfrAmt:0}):x;
