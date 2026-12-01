@@ -216,6 +216,9 @@ input:disabled{background:var(--soft);color:var(--ink);opacity:1;-webkit-text-fi
 .kpis > div + div{border-left:1px solid var(--line)}
 .kpis span{display:block;font-size:12.5px;color:var(--muted)}
 .kpi-m{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:1px;font-variant-numeric:tabular-nums}
+.kpi-d{display:block;margin-top:6px;font-style:normal}
+.kpis .kpi-d span{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.5}
+.kpis .kpi-d b{font-weight:500;color:var(--ink)}
 .kpis strong{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 .res-body{padding:18px 20px 20px}
 .split-h{font-size:13px;color:var(--muted);margin:0 0 7px}
@@ -880,8 +883,8 @@ footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
         <div class="cap" id="out-mens"></div>
       </div>
       <div class="kpis">
-        <div><span id="sub1-lbl">Netto annuo</span><strong id="out-na">–</strong><em class="kpi-m" id="out-na-m" hidden></em></div>
-        <div><span id="sub2-lbl">Lordo annuo</span><strong id="out-ral">–</strong><em class="kpi-m" id="out-ral-m" hidden></em></div>
+        <div><span id="sub1-lbl">Netto annuo</span><strong id="out-na">–</strong><em class="kpi-m" id="out-na-m" hidden></em><em class="kpi-d" id="out-na-d" hidden></em></div>
+        <div><span id="sub2-lbl">Lordo annuo</span><strong id="out-ral">–</strong><em class="kpi-m" id="out-ral-m" hidden></em><em class="kpi-d" id="out-ral-d" hidden></em></div>
       </div>
       <div class="cmp-bar"><button type="button" class="cmp-btn" id="cmpPin"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg><span>Confronta con un'altra offerta</span></button><span class="cmp-hint" id="cmpHint"></span></div>
       <section class="cmp" id="cmp" hidden aria-labelledby="cmp-h">
@@ -999,6 +1002,7 @@ footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
       <div>
         <h3>Ultime modifiche</h3>
         <ol class="log">
+          <li><time datetime="2026-12-01">01/12/2026</time> Netto e lordo annuo divisi per voce: di cui RAL, bonus e premi, straordinari.</li>
           <li><time datetime="2026-12-01">01/12/2026</time> Straordinari in part-time: la paga oraria ora è quella del tempo pieno. Netto a lordo con 13ª e 14ª a ratei: la RAL ora corrisponde al netto mensile chiesto. Tessile, livello 1: aumenti fissi di 90,32 € (1.560 € da gennaio 2027, ipotesi di accordo dell'11/11/2024). Servizi ambientali, A2s da gennaio 2027: 3.000,25 € (tabelle del Ministero del Lavoro).</li>
           <li><time datetime="2026-12-01">01/12/2026</time> Studi professionali: minimi dal 1° dicembre 2026 con la quarta tranche del rinnovo (20 € al livello 3, tabelle Confprofessioni).</li>
           <li><time datetime="2026-11-21">21/11/2026</time> Massimale contributivo: ora riduce anche la quota IVS a carico dell'azienda nel costo azienda (23,81%) e non è più applicato due volte all'1% aggiuntivo sulla 13ª/14ª.</li>
@@ -1760,6 +1764,14 @@ function render(){
   $("out-na").textContent=eur(x.netto);
   { const show=true; $("out-na-m").hidden=!show; $("out-ral-m").hidden=!(show&&mode==="ln");
     $("out-na-m").textContent=`${eur(x.netto/12)}/12`; $("out-ral-m").textContent=`${eur(x.ral/12)}/12`; }
+  /* Riconduzione: di cui RAL, bonus, straordinari (netto di ogni voce = differenza tra i calcoli con e senza) */
+  { const bon=(x.mbo||0)+(x.pdr||0), str=x.straord||0;
+    const xs=str>0.004?calcola({...o,ral,mbo:0,pdr:0,mboTfrAmt:0,pdrTfrAmt:0,strRows:[]}):x0;
+    const lFix=x.ral-bon-str, lab=Math.abs(lFix-x.ralBase)<1?"RAL":"RAL e altre voci";
+    const L=[[lab,lFix,xs.netto],["bonus e premi",bon,x.netto-x0.netto],["straordinari",str,x0.netto-xs.netto]].filter((v,i)=>i===0||v[1]>0.004);
+    const on=L.length>1, h=k=>L.map(v=>`<span>di cui ${v[0]}<b>${eur(v[k])}</b></span>`).join("");
+    $("out-na-d").hidden=$("out-ral-d").hidden=!on;
+    $("out-na-d").innerHTML=on?h(2):""; $("out-ral-d").innerHTML=on?h(1):""; }
 
   /* 2. Ripartizione del lordo annuo: netto, contributi, imposte */
   const L=x.ral||1, sContr=x.inps+x.fpLav+x.sanLav, sTax=Math.max(0,x.netta+x.addReg+x.addCom+x.sost-x.bonus-x.ti), sNet=Math.max(0,L-sContr-sTax);
