@@ -123,3 +123,15 @@ claude-seo (page_checks, parse_html) su home, preavviso Logistica, prova Colf: n
 Fatto (direttamente su main; sorgenti ancora indietro, build da sorgenti non eseguita):
 - Comporto, prova, preavviso, ferie (25 pagine): title entro 60 e description entro 160 con varianti più corte (nome breve del CCNL, "Logistica" al posto del nome intero, frase finale abbreviata). Nuovo scripts/meta_corti.py usato dai quattro script. Numeri e tabelle invariati. Ora tutte le pagine del sito rispettano i limiti.
 - Rigenerando le pagine, le 6 pagine comporto hanno ricevuto il blocco "Altri contratti" (link_ccnl.py) e le pagine CCNL il link al proprio comporto, che mancava. lastmod in sitemap, IndexNow (200, 30 URL).
+
+## 2026-12-01
+Ricerche (WebSearch, 13 query + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore non filtra). Concorrenti stabili: pmi.it, money.it, quotidiano.net, fiscoetasse, lexplain, partitaiva, stipendionettocalcolatore, quifinanza, omnicalculator; colf: money.it, jooble, investireoggi, informazionefiscale, leggeinchiaro.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio 4°, Metalmeccanici, costo azienda, netto a lordo, RAL netto, tredicesima: nessun problema, dati strutturati validi.
+
+REGRESSIONE su main: il commit 58742db (01/12 03:53, "Studi professionali: minimi dal 1/12/2026") è stato generato dalla build del branch sorgenti, che è indietro rispetto a main. Ha aggiornato i minimi Studi professionali ma ha anche:
+- tolto dal calcolatore i CCNL Edilizia, Multiservizi, Vigilanza, Servizi fiduciari, UNEBA, Servizi ambientali (le loro pagine restano online);
+- ridotto la sitemap da circa 299 a 206 URL (fuori TFR, NASpI, bonus ISEE, costo colf, comporto, prova, preavviso, ferie e i 6 CCNL nuovi) e llms.txt;
+- tolto dalla home il meta di verifica AdSense, le favicon 48/96/192, l'opzione netto annuo nel netto a lordo, il formato del buono pasto;
+- tolto NASpI e TFR dalla barra rapida, spostato manifest/swiss.css/PWA su tutte le pagine.
+Il ripristino automatico (revert + riapplicazione dei soli numeri Studi professionali) è stato bloccato dai permessi dell'esecuzione: serve una decisione del titolare. Nessuna modifica al sito oggi.
