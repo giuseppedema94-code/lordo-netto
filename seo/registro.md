@@ -135,3 +135,13 @@ REGRESSIONE su main: il commit 58742db (01/12 03:53, "Studi professionali: minim
 - tolto dalla home il meta di verifica AdSense, le favicon 48/96/192, l'opzione netto annuo nel netto a lordo, il formato del buono pasto;
 - tolto NASpI e TFR dalla barra rapida, spostato manifest/swiss.css/PWA su tutte le pagine.
 Il ripristino automatico (revert + riapplicazione dei soli numeri Studi professionali) è stato bloccato dai permessi dell'esecuzione: serve una decisione del titolare. Nessuna modifica al sito oggi.
+
+## 2026-12-04
+(Nessuna voce il 02-03/12: esecuzioni senza registro.) Ricerche (WebSearch, 13 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore non filtra). Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscoetasse, lexplain, partitaiva, stipendionettocalcolatore, nettostipendio, quifinanza, leggeinchiaro, tuttocalcolato, centrofiscale; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, siti svizzeri (SERP deboli).
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Metalmeccanici, Metalmeccanici C3, Commercio 4°, tredicesima, scuola statale: nessun problema, dati strutturati validi (WebApplication, FAQPage, BreadcrumbList).
+
+Il branch sorgenti è ancora indietro rispetto a main: la build da sorgenti cambiava 302 file (sitemap 206 pagine contro 299). Annullata, non pubblicata. Main è stato ripristinato a mano il 01/12 (revert di 58742db).
+
+Fatto (direttamente su main):
+- llms.txt: aggiunti calcolo TFR, calcolo NASpI, bonus ISEE, costo colf, sezione "Regole dei contratti" (comporto, ferie, prova, preavviso) e i 6 CCNL mancanti (Edilizia, Multiservizi, Vigilanza, Servizi fiduciari, UNEBA, Servizi ambientali); "da X a X" sostituito con "circa X" per i dirigenti. IndexNow (200).
