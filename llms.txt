@@ -12,6 +12,16 @@
 - [Tredicesima netta 2026](https://stipendioccnl.it/tredicesima-netta/): come si calcola e importi netti per ogni CCNL e livello.
 - [Quattordicesima netta 2026](https://stipendioccnl.it/quattordicesima-netta/): chi la riceve, quando si paga e importi netti per i CCNL che la prevedono.
 - [RAL netto 2026](https://stipendioccnl.it/ral-netto/): tabella del netto annuo e mensile per RAL da 12.000 a 100.000 euro.
+- [Calcolo TFR 2026: quanto matura e quanto prendi netto](https://stipendioccnl.it/calcolo-tfr/): Calcolo TFR 2026: quota annua (RAL diviso 13,5 meno lo 0,50%), rivalutazione ISTAT e TFR netto alla fine del rapporto con la tassazione separata.
+- [Calcolo NASpI 2026: importo e durata mese per mese](https://stipendioccnl.it/calcolo-naspi/): Calcolo NASpI 2026 dalla RAL: 75% della retribuzione fino a 1.456,72 €, massimo 1.584,70 € al mese, durata e calo del 3% dal sesto mese.
+- [Bonus ISEE 2026: assegno unico, nido e nuovi nati](https://stipendioccnl.it/bonus-isee/): Bonus e assegni 2026 per ISEE: importi e soglie dalle circolari INPS, con il calcolo dell'assegno unico per figlio in base al tuo ISEE.
+- [Costo colf e badante 2026: calcolo e contributi INPS](https://stipendioccnl.it/costo-colf-badante/): Quanto costa una colf o una badante nel 2026: paga, tredicesima, TFR, contributi INPS trimestrali e Cassa Colf. Badante convivente BS circa 1.452,68 € al mese.
+
+## Regole dei contratti
+- [Comporto malattia 2026: quanti giorni in ogni CCNL](https://stipendioccnl.it/comporto-malattia/): Periodo di comporto per malattia nei principali CCNL: per quanti giorni il posto è conservato, con l'articolo del contratto.
+- [Ferie e permessi 2026: quanti ne spettano in ogni CCNL](https://stipendioccnl.it/ferie-permessi/): Giorni di ferie e ore di permessi retribuiti (ROL ed ex festività) nei principali contratti collettivi, con l'articolo del CCNL.
+- [Periodo di prova 2026: quanto dura in ogni CCNL](https://stipendioccnl.it/periodo-di-prova/): Durata massima del periodo di prova nei principali contratti collettivi, livello per livello, con l'articolo del CCNL e le regole che valgono sempre.
+- [Preavviso dimissioni e licenziamento 2026: giorni per CCNL](https://stipendioccnl.it/preavviso/): Quanti giorni di preavviso servono per dimissioni e licenziamento nei principali CCNL, per livello e anzianità, con l'articolo del contratto.
 
 ## Stipendi per CCNL e livello
 - [Indice dei CCNL](https://stipendioccnl.it/stipendio-netto/)
@@ -29,9 +39,15 @@
 - [Stipendio netto Gas-Acqua 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/gas-acqua/): Netto in busta 2026 con il CCNL Gas-Acqua: da 1.482 € a 2.367 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
 - [Stipendio netto Credito ABI 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/credito-abi/): Netto in busta 2026 con il CCNL Credito ABI: da 1.904 € a 3.175 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
 - [Stipendio netto Credito ABI complementare 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/credito-abi-complementare/): Netto in busta 2026 con il CCNL Credito ABI complementare: da 1.609 € a 2.640 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
-- [Stipendio netto Dirigenti ABI 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/dirigenti-abi/): Netto in busta 2026 con il CCNL Dirigenti ABI: da 3.843 € a 3.843 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
-- [Stipendio netto Dirigenti terziario 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/dirigenti-terziario/): Netto in busta 2026 con il CCNL Dirigenti terziario: da 2.923 € a 2.923 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
+- [Stipendio netto Dirigenti ABI 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/dirigenti-abi/): Netto in busta 2026 con il CCNL Dirigenti ABI: circa 3.843 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
+- [Stipendio netto Dirigenti terziario 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/dirigenti-terziario/): Netto in busta 2026 con il CCNL Dirigenti terziario: circa 2.923 € al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.
 - [Stipendio netto colf e badanti 2026: CCNL lavoro domestico](https://stipendioccnl.it/stipendio-netto/colf-badanti/): Stipendio colf e badanti 2026 col CCNL lavoro domestico: minimi per livello, paga oraria, contributi INPS e netto. Badante convivente BS: circa 976 € netti.
+- [Stipendio netto Edilizia 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/edilizia-industria/): CCNL Edilizia 2026: minimi, RAL e netto in busta di tutti i livelli, da 1.395 € a 1.996 € netti al mese. Con 14 mensilità.
+- [Stipendio netto Multiservizi 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/multiservizi-pulizie/): CCNL Multiservizi 2026: minimi, RAL e netto in busta di tutti i livelli, da 1.207 € a 1.800 € netti al mese. Con 14 mensilità.
+- [Stipendio netto Vigilanza privata 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/vigilanza-privata/): CCNL Vigilanza privata 2026: minimi, RAL e netto in busta di tutti i livelli, da 1.214 € a 1.856 € netti al mese. Con 14 mensilità.
+- [Stipendio netto Servizi fiduciari 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/servizi-fiduciari/): CCNL Servizi fiduciari 2026: minimi, RAL e netto in busta di tutti i livelli, da 1.122 € a 1.625 € netti al mese. Con 14 mensilità.
+- [Stipendio netto UNEBA 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/uneba-assistenza/): CCNL UNEBA 2026: minimi, RAL e netto in busta di tutti i livelli, da 1.220 € a 1.639 € netti al mese. Con 14 mensilità.
+- [Stipendio netto Servizi ambientali 2026: tutti i livelli](https://stipendioccnl.it/stipendio-netto/servizi-ambientali/): CCNL Servizi ambientali 2026: minimi, RAL e netto in busta di tutti i livelli, da 1.270 € a 2.307 € netti al mese. Con 14 mensilità.
 
 ## Note
-Le cifre sono stime sul minimo contrattuale, senza familiari a carico; non sostituiscono la busta paga. Aggiornato il 2026-11-25. Contatto: info@stipendioccnl.it
+Le cifre sono stime sul minimo contrattuale, senza familiari a carico; non sostituiscono la busta paga. Aggiornato il 2026-12-04. Contatto: info@stipendioccnl.it
