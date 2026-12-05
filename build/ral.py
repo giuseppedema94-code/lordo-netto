@@ -29,7 +29,7 @@ def _ral():
         ('Che cos\'è la RAL?','La retribuzione annua lorda: tutto quello che il datore paga in un anno prima di contributi e tasse, compresi tredicesima ed eventuale quattordicesima. Non comprende i contributi a carico dell\'azienda, che fanno parte del costo del lavoro.'),
         ('Perché il mio netto è diverso dalla tabella?','Le addizionali regionale e comunale variano molto tra i comuni; familiari a carico, straordinari, premi, fondo pensione e buoni pasto spostano il risultato. Nel calcolatore puoi inserire tutte queste voci.')]
     body+=faqhtml(qs)
-    tt='RAL netto 2026: tabella da 12.000 a 100.000 euro'
+    tt='RAL netto 2026: calcolo da lordo a netto, tabella'
     dd=f'Netto 2026 per ogni RAL da 12.000 a 100.000 euro: annuo e mensile su 13 o 14 mensilità. Con 30.000 euro lordi il netto è circa {eur(b["m13"])} al mese.'
     write('ral-netto/index.html',page(fit(tt),dd,'/ral-netto/','#2f8a5f',body,[('RAL netto',None)],[faq(qs)]))
     urls.append('/ral-netto/')

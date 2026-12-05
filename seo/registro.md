@@ -145,3 +145,13 @@ Il branch sorgenti è ancora indietro rispetto a main: la build da sorgenti camb
 
 Fatto (direttamente su main):
 - llms.txt: aggiunti calcolo TFR, calcolo NASpI, bonus ISEE, costo colf, sezione "Regole dei contratti" (comporto, ferie, prova, preavviso) e i 6 CCNL mancanti (Edilizia, Multiservizi, Vigilanza, Servizi fiduciari, UNEBA, Servizi ambientali); "da X a X" sostituito con "circa X" per i dirigenti. IndexNow (200).
+
+## 2026-12-05
+Ricerche (WebSearch, 14 query + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore non filtra). Concorrenti stabili: pmi.it, money.it, quotidiano.net, fiscoetasse, lexplain, partitaiva, stipendionettocalcolatore, quifinanza, ipsoa; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, namirial; costo azienda: indeed, randstad, qonto; infermiere: randstad, money.it, italiaoggi (nessun CCNL sanità sul sito).
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio II, netto a lordo, costo azienda, RAL netto, calcolo TFR: nessun avviso, dati strutturati validi.
+
+Build da sorgenti ancora non allineata: cambiava 302 file (sitemap 206 pagine contro 299). Annullata, non pubblicata.
+
+Fatto (direttamente su main, e in build/ral.py):
+- RAL netto: title "RAL netto 2026: calcolo da lordo a netto, tabella" per le ricerche "lordo netto calcolo" e "ral netto calcolo". lastmod in sitemap, IndexNow.
