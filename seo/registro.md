@@ -155,3 +155,13 @@ Build da sorgenti ancora non allineata: cambiava 302 file (sitemap 206 pagine co
 
 Fatto (direttamente su main, e in build/ral.py):
 - RAL netto: title "RAL netto 2026: calcolo da lordo a netto, tabella" per le ricerche "lordo netto calcolo" e "ral netto calcolo". lastmod in sitemap, IndexNow.
+
+## 2026-12-06
+Ricerche (WebSearch, 15 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati. Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscoetasse, lexplain, partitaiva, stipendionettocalcolatore, quifinanza, ipsoa; docente: idealista, orizzontescuola, tecnicadellascuola; tredicesima: money.it, fiscal-focus, sky tg24; TFR: unimib, gigroup, avvocatoandreani; NASpI: money.it, pmi.it, centrofiscale.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio IV, Metalmeccanici, NASpI, costo colf: nessun avviso, dati strutturati validi.
+
+Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annullata.
+
+Fatto (su main e in build/gen_html.py):
+- Scuola statale: title "Stipendio docente netto 2026: tabella per anzianità e ATA", H1 e description che citano infanzia, primaria, medie, superiori (ricerca "stipendio docente netto"). llms.txt allineato, lastmod in sitemap, IndexNow.

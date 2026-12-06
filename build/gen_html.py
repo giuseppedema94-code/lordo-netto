@@ -120,7 +120,7 @@ for c in D:
     rows=''.join(f'<tr><td><a href="{BASE}/stipendio-netto/{cs}/{lvslug(l["n"])}/">{E(l["n"])}</a></td>{trcells(l,c)}</tr>' for l in c['lv'])
     H1=f'Stipendio netto {E(sh)} 2026: tutti i livelli'; extra_p=''
     if k=='scuola':
-        H1='Stipendio netto docenti e ATA 2026: scuola statale'
+        H1='Stipendio netto docenti e ATA 2026: tabella per anzianità'
         g=lambda pre:next(x for x in c['lv'] if x['n'].startswith(pre))
         extra_p=(f'<p>Netto in busta a inizio carriera (0-8 anni): docente di infanzia e primaria circa {eur(g("Docente infanzia")["netM"])} al mese, '+
                  (f'docente di scuola media o delle superiori (laureato) circa {eur(g("Docente secondaria I")["netM"])}, ' if g("Docente secondaria I")["netM"]==g("Docente secondaria II grado, laureato")["netM"] else f'docente di scuola media circa {eur(g("Docente secondaria I")["netM"])}, docente delle superiori laureato circa {eur(g("Docente secondaria II grado, laureato")["netM"])}, ')+
@@ -138,8 +138,8 @@ for c in D:
     body+=faqhtml(qs)
     TT=fit(f'Stipendio netto {sh} 2026 per livello'); DD=f'Netto in busta 2026 con il CCNL {sh}: da {eur(lo["netM"])} a {eur(hi["netM"])} al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.'
     if k=='scuola':
-        TT='Stipendio netto docenti e ATA 2026: scuola statale'
-        DD=f'Stipendio netto 2026 di docenti e personale ATA della scuola statale: da {eur(lo["netM"])} a {eur(hi["netM"])} al mese, per profilo e anzianità.'
+        TT='Stipendio docente netto 2026: tabella per anzianità e ATA'
+        DD=f'Stipendio netto 2026 dei docenti (infanzia, primaria, medie, superiori) e del personale ATA: da {eur(lo["netM"])} a {eur(hi["netM"])} al mese, per profilo e anzianità.'
     write(f'stipendio-netto/{cs}/index.html',page(TT,DD,f'/stipendio-netto/{cs}/',col,body,[('Stipendi per CCNL',f'{BASE}/stipendio-netto/'),(sh,None)],[faq(qs)]))
     urls.append(f'/stipendio-netto/{cs}/'); hub_items.append((sh,cs,c))
     for l in c['lv']:
