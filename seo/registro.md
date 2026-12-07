@@ -165,3 +165,13 @@ Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annul
 
 Fatto (su main e in build/gen_html.py):
 - Scuola statale: title "Stipendio docente netto 2026: tabella per anzianità e ATA", H1 e description che citano infanzia, primaria, medie, superiori (ricerca "stipendio docente netto"). llms.txt allineato, lastmod in sitemap, IndexNow.
+
+## 2026-12-07
+Ricerche (WebSearch, 15 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati. Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscoetasse, lexplain, partitaiva, stipendionettocalcolatore, nettostipendio, ipsoa; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, money.it, partitaiva, fiscozen; costo azienda: indeed, randstad, qonto; tredicesima: money.it, fiscal-focus, sky tg24, pmi.it; TFR: money.it, pmi.it, avvocatoandreani, gigroup; NASpI: money.it, pmi.it, centrofiscale.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio IV, Metalmeccanici C3, costo azienda, netto a lordo, calcolo TFR, tredicesima: nessun avviso, dati strutturati validi.
+
+Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annullata.
+
+Fatto (su main e in build/tredicesima.py, build/finish.py):
+- Tredicesima: title "Calcolo tredicesima 2026: netto per CCNL e livello" (ricerca "calcolo tredicesima 2026", picco a dicembre) e nuova FAQ "Quando si paga la tredicesima?" anche nel FAQPage. llms.txt allineato, lastmod in sitemap, IndexNow.

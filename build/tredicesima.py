@@ -42,9 +42,10 @@ def _tred():
     qs=[('Quanto è la tredicesima netta?',f'Circa il 70% della tredicesima lorda per i redditi fino a 28.000 euro: sul lordo si pagano l\'INPS (9,19%) e l\'IRPEF al 23% senza detrazioni. Al IV livello Commercio sono circa {eur(ex["t13n"])} netti su {eur(ex["t13l"])} lordi.'),
         ('Perché la tredicesima è tassata di più?','Non c\'è un\'aliquota speciale. Le detrazioni per lavoro dipendente sono già ripartite sulle dodici buste ordinarie, quindi sulla tredicesima l\'IRPEF si paga piena. Il conguaglio di fine anno riallinea il totale.'),
         ('La tredicesima spetta anche a chi ha lavorato pochi mesi?','Sì, in proporzione: un dodicesimo della retribuzione mensile per ogni mese lavorato. Di solito conta come mese intero una frazione di almeno 15 giorni.'),
+        ('Quando si paga la tredicesima?','Con lo stipendio di dicembre, di solito prima di Natale; la data precisa la fissa il CCNL. Se il rapporto di lavoro finisce prima, i ratei maturati arrivano con l\'ultima busta paga.'),
         ('Sulla tredicesima si pagano le addizionali?','No, le addizionali regionale e comunale si trattengono a rate nelle buste ordinarie, non sulla tredicesima.')]
     body+=faqhtml(qs)
-    tt='Tredicesima netta 2026: calcolo e importi per CCNL'
+    tt='Calcolo tredicesima 2026: netto per CCNL e livello'
     dd='Tredicesima netta 2026: come si calcola, perché è più bassa di un mese normale e quanto vale livello per livello in 16 CCNL, dal Commercio alla Scuola.'
     write('tredicesima-netta/index.html',page(fit(tt),dd,'/tredicesima-netta/','#2f8a5f',body,[('Tredicesima netta',None)],[faq(qs)]))
     urls.append('/tredicesima-netta/')
