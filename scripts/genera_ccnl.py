@@ -182,7 +182,7 @@ def pagina_ccnl(c):
     nets = [N.mensile(mn, mens) for _, mn in c["livelli"]]
     trs = [N.tredicesima(mn) for _, mn in c["livelli"]]
     lo, hi = min(range(len(nets)), key=nets.__getitem__), max(range(len(nets)), key=nets.__getitem__)
-    title = f"Stipendio netto {br} 2026: tutti i livelli"
+    title = next(t for t in (f"Stipendio netto CCNL {br} 2026: tabella per livello", f"Stipendio netto CCNL {br} 2026 per livello", f"Stipendio netto {br} 2026: tutti i livelli") if len(t) <= 60)
     desc = (f"CCNL {br} 2026: minimi, RAL e netto in busta di tutti i livelli, da {eur(nets[lo])} € a {eur(nets[hi])} € netti al mese. "
             f"Con {mens_txt(mens)} mensilità.")
     uno = len(nets) == 1  # un solo livello (es. dirigenti): niente "da X a X"
