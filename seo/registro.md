@@ -175,3 +175,13 @@ Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annul
 
 Fatto (su main e in build/tredicesima.py, build/finish.py):
 - Tredicesima: title "Calcolo tredicesima 2026: netto per CCNL e livello" (ricerca "calcolo tredicesima 2026", picco a dicembre) e nuova FAQ "Quando si paga la tredicesima?" anche nel FAQPage. llms.txt allineato, lastmod in sitemap, IndexNow.
+
+## 2026-12-08
+Ricerche (WebSearch, 15 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati. Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscoetasse, lexplain, partitaiva, stipendionettocalcolatore, fiscomania, lazio.cgil; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, fiscozen, namirial; costo azienda: indeed, randstad, qonto; tredicesima: money.it, fiscal-focus, sky tg24, pmi.it; TFR: pmi.it, money.it, rivaluta, coverflex; NASpI: money.it, pmi.it, centrofiscale; turismo: randstad, businessonline, leggeinchiaro, ilccnl.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio IV, Turismo, Metalmeccanici, tredicesima, NASpI: nessun avviso, dati strutturati validi.
+
+Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annullata.
+
+Fatto (su main, in build/gen_html.py e scripts/genera_ccnl.py):
+- 21 pagine CCNL: title con "CCNL" e "tabella per livello" (es. "Stipendio netto CCNL Turismo 2026: tabella per livello"), come i concorrenti che stanno sopra; entro 60 caratteri, H1 invariati. Uniformate anche le 6 pagine nuove che avevano "tutti i livelli". lastmod in sitemap, IndexNow.

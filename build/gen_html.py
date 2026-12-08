@@ -136,7 +136,7 @@ for c in D:
         (f'Quanto è la tredicesima netta con il CCNL {sh}?',f'Con i minimi 2026 va da circa {eur(min(x["t13n"] for x in c["lv"]))} a {eur(max(x["t13n"] for x in c["lv"]))} netti, per un anno intero di lavoro. Gli importi livello per livello sono nella <a href="{BASE}/tredicesima-netta/#{cs}">tabella della tredicesima netta</a>.'),
         ('Il netto indicato comprende scatti e superminimo?','No: è calcolato sul minimo contrattuale. Scatti di anzianità, superminimo, straordinari e addizionali del tuo comune lo cambiano; puoi inserirli nel calcolatore.')]
     body+=faqhtml(qs)
-    TT=fit(f'Stipendio netto {sh} 2026 per livello'); DD=f'Netto in busta 2026 con il CCNL {sh}: da {eur(lo["netM"])} a {eur(hi["netM"])} al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.'
+    TT=next(t for t in (f'Stipendio netto CCNL {sh} 2026: tabella per livello',f'Stipendio netto CCNL {sh} 2026 per livello',fit(f'Stipendio netto {sh} 2026 per livello')) if len(t)<=60); DD=f'Netto in busta 2026 con il CCNL {sh}: da {eur(lo["netM"])} a {eur(hi["netM"])} al mese. Minimi, RAL e netto per ogni livello, con IRPEF, INPS e addizionali.'
     if k=='scuola':
         TT='Stipendio docente netto 2026: tabella per anzianità e ATA'
         DD=f'Stipendio netto 2026 dei docenti (infanzia, primaria, medie, superiori) e del personale ATA: da {eur(lo["netM"])} a {eur(hi["netM"])} al mese, per profilo e anzianità.'
