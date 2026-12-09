@@ -7,3 +7,4 @@ python3 gen_html.py /home/claude/lordo-netto ""
 python3 build.py
 python3 header.py
 python3 finish.py
+python3 ral_pagine.py /home/claude/lordo-netto

@@ -185,3 +185,13 @@ Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annul
 
 Fatto (su main, in build/gen_html.py e scripts/genera_ccnl.py):
 - 21 pagine CCNL: title con "CCNL" e "tabella per livello" (es. "Stipendio netto CCNL Turismo 2026: tabella per livello"), come i concorrenti che stanno sopra; entro 60 caratteri, H1 invariati. Uniformate anche le 6 pagine nuove che avevano "tutti i livelli". lastmod in sitemap, IndexNow.
+
+## 2026-12-09
+Ricerche (WebSearch, 14 query + site:): stipendioccnl.it ancora assente in tutte; site: 0 risultati. Concorrenti stabili: money.it, pmi.it, quotidiano.net, partitaiva, lexplain, fiscoetasse, stipendionettocalcolatore, nettostipendio, calcolostipendionettoonline, centrofiscale; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, fiscozen; costo azienda: indeed, randstad, qonto; tredicesima: pmi.it, money.it, namirial; infermiere: randstad, money.it, ticonsiglio (nessun CCNL sanità sul sito); "stipendio netto 30000 euro lordi": nettocalc, money.it, nettostipendio (pagine per singola RAL).
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio II, Edilizia, costo azienda, netto a lordo, RAL netto, tredicesima: nessun avviso, dati strutturati validi.
+
+Build da sorgenti ancora non allineata (302 file, sitemap 206 contro 299): annullata.
+
+Fatto (su main e nel nuovo build/ral_pagine.py, chiamato da all.sh):
+- 13 pagine /ral-netto/<ral>/ (20.000-60.000 euro), dai numeri già in ral.json: netto annuo e mensile 13/14, voci trattenute, quanto rende un aumento, FAQ e breadcrumb in JSON-LD. Link dalla tabella RAL netto, llms.txt, sitemap (312 URL), IndexNow.
