@@ -478,8 +478,13 @@
    "fondo": "Previndai",
    "sanita": "FASI"
   },
-  "note": "Il CCNL non fissa un minimo mensile ma un trattamento minimo complessivo di garanzia (TMCG) di 85.000 € lordi l'anno dal 2026 (80.000 € nel 2025). Il confronto si fa entro il 31 dicembre: se la retribuzione dell'anno resta sotto, la differenza arriva come una tantum con la busta di dicembre. Contano anche superminimi e assegni ad personam; non contano i compensi variabili legati a risultati (MBO), le una tantum e il rimborso spese forfettario. L'importo mensile qui è il TMCG diviso per 13. Previndai: azienda 4% della retribuzione con almeno 4.800 € l'anno più un ulteriore 2%, dirigente 2%, su retribuzioni fino a 200.000 €. FASI: 1.120 € l'anno a tuo carico e 2.180 € a carico dell'azienda. Per i dirigenti niente cassa integrazione né FIS.",
+  "note": "Il CCNL non fissa un minimo mensile ma un trattamento minimo complessivo di garanzia (TMCG) di 85.000 € lordi l'anno dal 2026 (80.000 € nel 2025). Il confronto si fa entro il 31 dicembre: se la retribuzione dell'anno resta sotto, la differenza arriva come una tantum con la busta di dicembre. Contano anche superminimi e assegni ad personam; non contano i compensi variabili legati a risultati (MBO), le una tantum e il rimborso spese forfettario. Il CCNL prevede 13 mensilità o il maggior numero previsto in azienda: l'importo mensile qui è il TMCG diviso per 13 (con 14 mensilità, scegli 14 nel calcolatore). Previndai: azienda 4% della retribuzione con almeno 4.800 € l'anno più un ulteriore 2%, dirigente 2%, su retribuzioni fino a 200.000 €. FASI: 1.120 € l'anno a tuo carico e 2.180 € a carico dell'azienda. Per i dirigenti niente cassa integrazione né FIS.",
   "mens_nota": "",
-  "lead_liv": "Con il CCNL Dirigenti industria il trattamento minimo complessivo di garanzia 2026 è di {ral} € lordi l'anno, cioè {mn} € al mese per 13 mensilità: circa <b>{nm} € netti</b> in una busta ordinaria."
+  "lead_liv": "Con il CCNL Dirigenti industria il trattamento minimo complessivo di garanzia 2026 è di {ral} € lordi l'anno, cioè {mn} € al mese per 13 mensilità: circa <b>{nm} € netti</b> in una busta ordinaria.",
+  "annuo": 85000,
+  "mensOpz": [
+   13,
+   14
+  ]
  }
 ]

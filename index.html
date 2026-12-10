@@ -1093,7 +1093,8 @@ const CCNL = {
   dirind:{nome:"Industria – Dirigenti (Confindustria-Federmanager)",mens:13,fonte:"Trattamento minimo complessivo di garanzia 2026 di 85.000 € annui lordi (rinnovo 13/11/2024, vigenza 2025-2027), diviso per 13 mensilità",
     livelli:[["Dirigente", 6538.4615]], def:0,
     preset:{"fpLav": 2, "fpDat": 6, "fpDatMin": [4, 4800, 200000], "sanLav": 1120, "sanDat": 2180, "fondo": "Previndai", "sanita": "FASI"},
-    note:"Il CCNL non fissa un minimo mensile ma un trattamento minimo complessivo di garanzia (TMCG) di 85.000 € lordi l'anno dal 2026 (80.000 € nel 2025). Il confronto si fa entro il 31 dicembre: se la retribuzione dell'anno resta sotto, la differenza arriva come una tantum con la busta di dicembre. Contano anche superminimi e assegni ad personam; non contano i compensi variabili legati a risultati (MBO), le una tantum e il rimborso spese forfettario. L'importo mensile qui è il TMCG diviso per 13. Previndai: azienda 4% della retribuzione con almeno 4.800 € l'anno più un ulteriore 2%, dirigente 2%, su retribuzioni fino a 200.000 €. FASI: 1.120 € l'anno a tuo carico e 2.180 € a carico dell'azienda. Per i dirigenti niente cassa integrazione né FIS."},
+    annuo:85000,mensOpz:[13, 14],
+    note:"Il CCNL non fissa un minimo mensile ma un trattamento minimo complessivo di garanzia (TMCG) di 85.000 € lordi l'anno dal 2026 (80.000 € nel 2025). Il confronto si fa entro il 31 dicembre: se la retribuzione dell'anno resta sotto, la differenza arriva come una tantum con la busta di dicembre. Contano anche superminimi e assegni ad personam; non contano i compensi variabili legati a risultati (MBO), le una tantum e il rimborso spese forfettario. Il CCNL prevede 13 mensilità o il maggior numero previsto in azienda: l'importo mensile qui è il TMCG diviso per 13 (con 14 mensilità, scegli 14 nel calcolatore). Previndai: azienda 4% della retribuzione con almeno 4.800 € l'anno più un ulteriore 2%, dirigente 2%, su retribuzioni fino a 200.000 €. FASI: 1.120 € l'anno a tuo carico e 2.180 € a carico dell'azienda. Per i dirigenti niente cassa integrazione né FIS."},
   abi:{nome:"Credito – Bancari ABI",mens:13,fonte:"Stipendi dal 1° marzo 2026 (CCNL 23/11/2023, in proroga)",
     livelli:[["Quadro direttivo 4° liv.",5160.06],["Quadro direttivo 3° liv.",4396.88],["Quadro direttivo 2° liv.",3965.48],["Quadro direttivo 1° liv.",3743.21],["3ª area 4° liv.",3341.90],["3ª area 3° liv.",3059.49],["3ª area 2° liv.",2890.41],["3ª area 1° liv.",2742.34],["Area unificata (ex 1ª e 2ª)",2479.45]], def:7},
   abicompl:{nome:"Credito – Contratto complementare ABI",mens:13,fonte:"Tabelle ABI dal 1° marzo 2026 ridotte del 20% (assunti dopo il 19/1/2012)",
@@ -1369,15 +1370,18 @@ function fillLivelli(){
   s.innerHTML="";
   c.livelli.forEach(([n,v,a,al],i)=>{const o=document.createElement("option");o.value=i;o.textContent=`${n} – ${eur(v,2)}/mese`+(a?` + ${al} ${eur(a,2)}`:"");s.appendChild(o);});
   s.value=c.def; $("mens").value=c.mens;
-  { const fix=c.livelli.length>0; $("mens-box").hidden=fix; $("livello-box").classList.toggle("w4",!fix); $("livello-box").classList.toggle("full",fix); }
+  // mensOpz: il CCNL ammette più mensilità a parità di totale annuo (es. dirigenti industria 13 o 14)
+  [...$("mens").options].forEach(o=>o.hidden=o.disabled=!!c.mensOpz&&!c.mensOpz.includes(+o.value));
+  { const fix=c.livelli.length>0&&!c.mensOpz; $("mens-box").hidden=fix; $("livello-box").classList.toggle("w4",!fix); $("livello-box").classList.toggle("full",fix); }
   $("livello").disabled=!c.livelli.length;
   ralTouched=false;
 }
 function ralDaCcnl(){
   const c=CCNL[$("ccnl").value];
   if(!c.livelli.length)return null;
-  const min=c.livelli[+$("livello").value][1]+terzoDelta();
   const pt=(numv("pt")||100)/100;
+  if(c.annuo) return Math.round(c.annuo*pt*100)/100; // totale annuo fisso, diviso per le mensilità scelte
+  const min=c.livelli[+$("livello").value][1]+terzoDelta();
   return Math.round(min*(+$("mens").value)*pt*100)/100;
 }
 /* ---- comuni ---- */
@@ -1727,7 +1731,7 @@ function ccnlInfo(o){
   const pr=curPreset()||{}, chips=[];
   if(pr.fondo)chips.push(pr.fondo); if(pr.sanita)chips.push(pr.sanita);
   if(o.fis)chips.push(`FIS ${pct(o.fis*100)}`); if(o.ebt)chips.push("Ente bilaterale 0,05%"); if(o.fsc)chips.push("Fondo di solidarietà 0,067%");
-  $("ccnl-info").innerHTML=`<b>${c.mens} mensilità</b>, come prevede il contratto. ${esc(c.fonte)}.`+(chips.length?`<div class="chips"><span style="align-self:center">Già applicati:</span>${chips.map(t=>`<span class="chip">${esc(t)}</span>`).join("")}</div>`:"");
+  $("ccnl-info").innerHTML=(c.mensOpz?`<b>${c.mensOpz.join(" o ")} mensilità</b>: 13 da contratto, di più se previste in azienda. ${esc(c.fonte)}.`:`<b>${c.mens} mensilità</b>, come prevede il contratto. ${esc(c.fonte)}.`)+(chips.length?`<div class="chips"><span style="align-self:center">Già applicati:</span>${chips.map(t=>`<span class="chip">${esc(t)}</span>`).join("")}</div>`:"");
 }
 function render(){
   syncRinn(); syncExtra();

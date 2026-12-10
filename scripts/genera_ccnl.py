@@ -267,6 +267,7 @@ def main():
         voce = (f'  {c["key"]}:{{nome:{json.dumps(c["nome"], ensure_ascii=False)},mens:{c["mens"]},fonte:{json.dumps(c["fonte"], ensure_ascii=False)},\n'
                 f'    livelli:{json.dumps(c["livelli"], ensure_ascii=False)}, def:{c.get("def", len(c["livelli"]) // 2)},\n'
                 + (f'    preset:{json.dumps(c["preset"], ensure_ascii=False)},\n' if c.get("preset") else "")
+                + (f'    annuo:{c["annuo"]},mensOpz:{json.dumps(c["mensOpz"])},\n' if c.get("mensOpz") else "")
                 + f'    note:{json.dumps(c.get("note", ""), ensure_ascii=False)}}},\n')
         home = re.sub(r"\n  " + re.escape(c["key"]) + r":\{nome:.*?\n    note:.*?\},\n", "\n", home, flags=re.S)
         home = inserisci_prima(home, "  abi:{nome:", voce, f'  {c["key"]}:{{nome:')
