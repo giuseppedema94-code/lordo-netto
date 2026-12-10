@@ -8,6 +8,7 @@
 - [Costo azienda 2026, tabella](https://stipendioccnl.it/costo-azienda/): costo annuo di un dipendente per RAL da 15.000 a 80.000 euro, con INPS azienda, INAIL e TFR.
 - [Netto a lordo](https://stipendioccnl.it/#netto-lordo): RAL necessaria per un netto desiderato.
 - [Netto a lordo 2026, tabella](https://stipendioccnl.it/netto-lordo/): RAL su 13 e 14 mensilità per ogni netto mensile da 1.000 a 4.000 euro.
+- Lordo per singolo netto mensile: [1.200 euro netti](https://stipendioccnl.it/netto-lordo/1200/), [1.300 euro netti](https://stipendioccnl.it/netto-lordo/1300/), [1.400 euro netti](https://stipendioccnl.it/netto-lordo/1400/), [1.500 euro netti](https://stipendioccnl.it/netto-lordo/1500/), [1.600 euro netti](https://stipendioccnl.it/netto-lordo/1600/), [1.700 euro netti](https://stipendioccnl.it/netto-lordo/1700/), [1.800 euro netti](https://stipendioccnl.it/netto-lordo/1800/), [2.000 euro netti](https://stipendioccnl.it/netto-lordo/2000/), [2.200 euro netti](https://stipendioccnl.it/netto-lordo/2200/), [2.500 euro netti](https://stipendioccnl.it/netto-lordo/2500/), [3.000 euro netti](https://stipendioccnl.it/netto-lordo/3000/).
 - [Confronto offerte](https://stipendioccnl.it/#confronta): due offerte di lavoro a confronto sul netto.
 - [Calcolo tredicesima 2026](https://stipendioccnl.it/tredicesima-netta/): come si calcola, quando si paga e importi netti per ogni CCNL e livello.
 - [Quattordicesima netta 2026](https://stipendioccnl.it/quattordicesima-netta/): chi la riceve, quando si paga e importi netti per i CCNL che la prevedono.
