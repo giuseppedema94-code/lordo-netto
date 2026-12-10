@@ -16,6 +16,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import netto as N  # noqa: E402
 
 SITE = "https://stipendioccnl.it"
+TR_BASSA = "Sulla tredicesima si pagano INPS e IRPEF ma non si applicano le detrazioni, che sono già nelle buste ordinarie: per questo il netto è più basso di quello di un mese normale."
+TR_ALTA = "Sulla tredicesima si pagano INPS e IRPEF ma non si trattengono le addizionali regionale e comunale, che restano nelle buste ordinarie. A questo stipendio le detrazioni sono basse o nulle, quindi il netto è un po' più alto di quello di un mese normale."
 OGGI = dt.date.today().isoformat()
 TPL_LIV = (ROOT / "stipendio-netto/gas-acqua/4-livello/index.html").read_text(encoding="utf-8")
 TPL_CCNL = (ROOT / "stipendio-netto/gas-acqua/index.html").read_text(encoding="utf-8")
@@ -123,8 +125,8 @@ def pagina_livello(c, i):
         (f"Qual è la RAL minima del {lv} {br}?",
          f"La RAL minima è di {eur(mn * mens)} €, cioè il minimo mensile per {mens_txt(mens)} mensilità."),
         (f"Quanto è la tredicesima netta al {lv} {br}?",
-         f"Circa {eur(tr)} € netti su {eur(mn)} € lordi, per un anno intero di lavoro. Sulla tredicesima si pagano INPS e IRPEF ma non si applicano "
-         f"le detrazioni, che sono già nelle buste ordinarie: per questo il netto è più basso di quello di un mese normale.{q14} "
+         f"Circa {eur(tr)} € netti su {eur(mn)} € lordi, per un anno intero di lavoro. "
+         + (TR_BASSA if round(tr) < round(nm) else TR_ALTA) + f"{q14} "
          f'<a href="/tredicesima-netta/#{c["slug"]}">Come si calcola la tredicesima</a>.'),
         *([(f"Quanto prende netto un part-time al {lv} {br}?",
             f"Con {c['pt']['ore'][0]} ore settimanali su {c['pt']['full']} circa {eur(N.mensile(mn * c['pt']['ore'][0] / c['pt']['full'], mens))} € netti al mese, "
@@ -145,8 +147,9 @@ def pagina_livello(c, i):
     fonte = f' Fonte dei minimi: <a href="{e(c["fonte_url"])}" rel="noopener">{e(c["fonte_nome"])}</a>.' if c.get("fonte_url") else ""
     main = (f'<main class="w"><div class="crumb"><a href="/stipendio-netto/">Stipendi per CCNL</a> › <a href="{base}">{e(br)}</a> › {e(lab)}</div>'
             f"<h1>Stipendio netto {e(br)} {e(lv)} 2026</h1>\n"
-            f'<p class="lead">Con il CCNL {e(br)}, al {e(lv)} la retribuzione minima è di {eur(mn, True)} € lordi al mese per {mens_txt(mens)} mensilità{c.get("mens_nota", "")}: '
-            f"circa <b>{eur(nm)} € netti</b> in una busta ordinaria.</p>\n{da_sapere(c)}"
+            + (f'<p class="lead">{c["lead_liv"].format(mn=eur(mn, True), ral=eur(mn * mens), nm=eur(nm))}</p>\n' if c.get("lead_liv") else
+               f'<p class="lead">Con il CCNL {e(br)}, al {e(lv)} la retribuzione minima è di {eur(mn, True)} € lordi al mese per {mens_txt(mens)} mensilità{c.get("mens_nota", "")}: '
+               f"circa <b>{eur(nm)} € netti</b> in una busta ordinaria.</p>\n") + f"{da_sapere(c)}"
             f'<div class="hero"><div class="big"><span>Netto in busta</span><b>{eur(nm)} €</b></div><div><span>Lordo mensile</span><b>{eur(mn)} €</b></div>'
             f'<div><span>Netto annuo</span><b>{eur(a["netto"])} €</b></div></div>\n'
             + storico + pt_tab(c, [(e(lab), mn)]) + "\n<h2>Dal lordo al netto in un anno</h2>" + tab + "\n"
@@ -154,7 +157,7 @@ def pagina_livello(c, i):
             '<p class="note">Stima sul minimo contrattuale: superminimo, scatti di anzianità, straordinari, fondo pensione e addizionali del tuo comune '
             "cambiano il risultato. Nel calcolatore li trovi tutti.</p>\n" + CNEL.format(extra=fonte)
             + (TOG_JS if storico else "") + faq_html(faq)
-            + f'<h2>Altri livelli {e(br)}</h2><ul class="lv">{altri}</ul></main>')
+            + (f'<h2>Altri livelli {e(br)}</h2><ul class="lv">{altri}</ul>' if altri else "") + "</main>")
     ld = {"@context": "https://schema.org", "@graph": [crumbs([("Home", SITE + "/"), ("Stipendi per CCNL", SITE + "/stipendio-netto/"),
                                                                 ("" + br, SITE + base), (lab, url)]), faq_ld(faq)]}
     return url, con_main(testa(TPL_LIV, title, desc, url, ld), main)
@@ -205,8 +208,12 @@ def pagina_ccnl(c):
     righe = [(l, f"{base}{slug_liv(l)}/", i) for i, (l, _) in enumerate(c["livelli"])]
     fonte = f' Fonte dei minimi: <a href="{e(c["fonte_url"])}" rel="noopener">{e(c["fonte_nome"])}</a>.' if c.get("fonte_url") else ""
     main = (f'<main class="w"><div class="crumb"><a href="/stipendio-netto/">Stipendi per CCNL</a> › {e(br)}</div>'
-            f"<h1>Stipendio netto {e(br)} 2026: tutti i livelli</h1>\n"
-            f'<p class="lead">{e(c["nome"])}: minimi in vigore, RAL e netto in busta per ogni livello, con {mens_txt(mens)} mensilità{c.get("mens_nota", "")}. {e(c["fonte"])}.</p>\n{da_sapere(c)}'
+            + (f"<h1>Stipendio netto {e(br)} 2026</h1>\n"
+               f'<p class="lead">{e(c["nome"])}: minimo in vigore, RAL e netto in busta, con {mens_txt(mens)} mensilità{c.get("mens_nota", "")}. {e(c["fonte"])}.</p>\n'
+               if uno else
+               f"<h1>Stipendio netto {e(br)} 2026: tutti i livelli</h1>\n"
+               f'<p class="lead">{e(c["nome"])}: minimi in vigore, RAL e netto in busta per ogni livello, con {mens_txt(mens)} mensilità{c.get("mens_nota", "")}. {e(c["fonte"])}.</p>\n')
+            + f"{da_sapere(c)}"
             + periodi_tab(c, righe) + "\n"
             + pt_tab(c, [(f'<a href="{base}{slug_liv(l)}/">{e(l)}</a>', mn) for l, mn in c["livelli"]])
             + f'<a class="cta" href="/?ccnl={c["key"]}">Calcola il tuo netto {e(br)}</a>\n'
@@ -259,7 +266,8 @@ def main():
         # calcolatore: oggetto CCNL
         voce = (f'  {c["key"]}:{{nome:{json.dumps(c["nome"], ensure_ascii=False)},mens:{c["mens"]},fonte:{json.dumps(c["fonte"], ensure_ascii=False)},\n'
                 f'    livelli:{json.dumps(c["livelli"], ensure_ascii=False)}, def:{c.get("def", len(c["livelli"]) // 2)},\n'
-                f'    note:{json.dumps(c.get("note", ""), ensure_ascii=False)}}},\n')
+                + (f'    preset:{json.dumps(c["preset"], ensure_ascii=False)},\n' if c.get("preset") else "")
+                + f'    note:{json.dumps(c.get("note", ""), ensure_ascii=False)}}},\n')
         home = re.sub(r"\n  " + re.escape(c["key"]) + r":\{nome:.*?\n    note:.*?\},\n", "\n", home, flags=re.S)
         home = inserisci_prima(home, "  abi:{nome:", voce, f'  {c["key"]}:{{nome:')
         # home: albero dei contratti

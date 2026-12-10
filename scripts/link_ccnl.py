@@ -3,8 +3,9 @@ import re, glob
 hubs = []
 for p in sorted(glob.glob('stipendio-netto/*/index.html')):
     slug = p.split('/')[1]
-    t = re.search(r'<title>Stipendio netto (.+?) 2026', open(p).read())
+    t = re.search(r'<title>Stipendio netto (?:CCNL )?(.+?) 2026', open(p).read())
     if t: hubs.append((slug, t.group(1)))
+    elif slug == 'scuola-statale': hubs.append((slug, 'docenti e ATA'))  # title "Stipendio docente netto 2026..." 
 def blocco(cur):
     li = ''.join(f'<li><a href="/stipendio-netto/{s}/">{n}</a></li>' for s, n in hubs if s != cur)
     return f'<h2 id="altri-ccnl">Altri contratti</h2><ul class="lv">{li}</ul>'

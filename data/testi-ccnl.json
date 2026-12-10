@@ -124,5 +124,11 @@
   "Accordo di rinnovo del CCNL dirigenti del 15 luglio 2025 (scadenza 31/7/2028)",
   "ABI",
   true
+ ],
+ "dirigenti-industria": [
+  "https://ance.it/wp-content/uploads/allegati/Federmanager_Circolare_Rinnovo-CCNL-Confindustria_Federmanager_13_11_2024.pdf",
+  "Circolare sul rinnovo del 13 novembre 2024 (vigenza 2025-2027)",
+  "Federmanager",
+  true
  ]
 }

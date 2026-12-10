@@ -448,5 +448,38 @@
     30
    ]
   }
+ },
+ {
+  "key": "dirind",
+  "slug": "dirigenti-industria",
+  "breve": "Dirigenti industria",
+  "nome": "Industria – Dirigenti (Confindustria-Federmanager)",
+  "mens": 13,
+  "fonte": "Trattamento minimo complessivo di garanzia 2026 di 85.000 € annui lordi (rinnovo 13/11/2024, vigenza 2025-2027), diviso per 13 mensilità",
+  "fonte_url": "https://ance.it/wp-content/uploads/allegati/Federmanager_Circolare_Rinnovo-CCNL-Confindustria_Federmanager_13_11_2024.pdf",
+  "fonte_nome": "Federmanager, circolare sul rinnovo del 13 novembre 2024",
+  "livelli": [
+   [
+    "Dirigente",
+    6538.4615
+   ]
+  ],
+  "def": 0,
+  "preset": {
+   "fpLav": 2,
+   "fpDat": 6,
+   "fpDatMin": [
+    4,
+    4800,
+    200000
+   ],
+   "sanLav": 1120,
+   "sanDat": 2180,
+   "fondo": "Previndai",
+   "sanita": "FASI"
+  },
+  "note": "Il CCNL non fissa un minimo mensile ma un trattamento minimo complessivo di garanzia (TMCG) di 85.000 € lordi l'anno dal 2026 (80.000 € nel 2025). Il confronto si fa entro il 31 dicembre: se la retribuzione dell'anno resta sotto, la differenza arriva come una tantum con la busta di dicembre. Contano anche superminimi e assegni ad personam; non contano i compensi variabili legati a risultati (MBO), le una tantum e il rimborso spese forfettario. L'importo mensile qui è il TMCG diviso per 13. Previndai: azienda 4% della retribuzione con almeno 4.800 € l'anno più un ulteriore 2%, dirigente 2%, su retribuzioni fino a 200.000 €. FASI: 1.120 € l'anno a tuo carico e 2.180 € a carico dell'azienda. Per i dirigenti niente cassa integrazione né FIS.",
+  "mens_nota": "",
+  "lead_liv": "Con il CCNL Dirigenti industria il trattamento minimo complessivo di garanzia 2026 è di {ral} € lordi l'anno, cioè {mn} € al mese per 13 mensilità: circa <b>{nm} € netti</b> in una busta ordinaria."
  }
 ]
