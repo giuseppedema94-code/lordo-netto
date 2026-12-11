@@ -205,3 +205,14 @@ Build da sorgenti ancora non allineata (315 file, sitemap 219 contro 312): annul
 
 Fatto (su main e nel nuovo build/netto_pagine.py, chiamato da all.sh):
 - 11 pagine /netto-lordo/<netto>/ (1.200-3.000 euro netti al mese), dai numeri già in nettolordo.json: RAL su 13 e 14 mensilità, lordo mensile, netto annuo, tredicesima netta, quanto lordo serve per 100 euro netti in più, FAQ e breadcrumb in JSON-LD. Link dalla tabella netto a lordo, llms.txt, sitemap (323 URL), IndexNow.
+
+## 2026-12-11
+Ricerche (WebSearch, 14 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore ignorato dal tool). Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscomania, lazio.cgil, lexplain, fiscoetasse, partitaiva, stipendionettocalcolatore, nettostipendio, dottrinalavoro; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, money.it, namirial, finom, fiscozen; costo azienda: indeed, randstad, qonto; busta paga 2026: fiscoetasse, quotidiano.net, money.it, ipsoa; tabelle retributive CCNL 2026: regione.piemonte, fiscoetasse, ilccnl (SERP debole); infermiere: randstad, money.it, italiaoggi (nessun CCNL sanità sul sito); colf: money.it, jooble, leggeinchiaro; tredicesima: pmi.it, money.it, namirial.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio IV, Metalmeccanici, Dirigenti industria (+ livello), netto a lordo, RAL 40.000, tredicesima: nessun avviso; description Dirigenti industria corta (107 caratteri).
+
+Build da sorgenti ancora non allineata (328 file): annullata.
+
+Fatto (su main, in build/gen_html.py e scripts/genera_ccnl.py):
+- Indice CCNL: title "Tabelle retributive CCNL 2026: stipendio netto per livello", description e lead con "tabelle retributive" (ricerca "tabelle retributive ccnl 2026", SERP debole).
+- Dirigenti industria, terziario, ABI: title "Stipendio netto CCNL Dirigenti … 2026: minimo e RAL" al posto di "per livello" (livello unico), H1 senza "tutti i livelli", description Dirigenti industria a 145 caratteri. llms.txt allineato, lastmod in sitemap, IndexNow.

@@ -194,7 +194,7 @@ note=f"""<h1>Note legali</h1><p class="lead">Ultimo aggiornamento: {AGG}.</p>
 write('note-legali/index.html',page('Note legali | stipendioccnl','Chi gestisce stipendioccnl.it, natura delle stime e limitazione di responsabilità.','/note-legali/','#16191d',note,[('Note legali',None)]))
 
 cards=''.join(f'<tr><td><a href="{BASE}/stipendio-netto/{cs}/">{E(sh)}</a></td><td>{E(c["nome"])}</td><td class="n">{len(c["lv"])}</td></tr>' for sh,cs,c in hub_items)
-body=f'''<h1>Stipendio netto 2026 per contratto e livello</h1><p class="lead">Scegli il tuo CCNL: per ogni livello trovi minimo, RAL e netto in busta.</p>
+body=f'''<h1>Stipendio netto 2026 per contratto e livello</h1><p class="lead">Tabelle retributive 2026: scegli il tuo CCNL e per ogni livello trovi minimo, RAL e netto in busta.</p>
 <table><thead><tr><th>CCNL</th><th>Contratto</th><th class="n">Livelli</th></tr></thead><tbody>{cards}</tbody></table>
 <a class="cta" href="{BASE}/">Vai al calcolatore</a>
 <h2>Come trovare il tuo CCNL e il tuo livello</h2>
@@ -207,7 +207,7 @@ body=f'''<h1>Stipendio netto 2026 per contratto e livello</h1><p class="lead">Sc
 qs=[('Dove trovo il CCNL che mi viene applicato?',"Nella lettera di assunzione e nell'intestazione della busta paga, insieme al livello. In caso di dubbio chiedi all'ufficio del personale."),
     ('Il netto delle tabelle è quello che ricevo in busta?','È il netto di una busta ordinaria sul minimo contrattuale, senza familiari a carico. Superminimo, scatti, straordinari e addizionali del tuo comune lo cambiano.')]
 body+=faqhtml(qs)
-write('stipendio-netto/index.html',page('Stipendio netto 2026 per CCNL e livello | stipendioccnl','Netto in busta 2026 per i principali CCNL italiani, livello per livello: minimi, RAL e netto mensile, con le tranche dei rinnovi.','/stipendio-netto/','#0f5c4d',body,[('Stipendi per CCNL',None)],[faq(qs)]))
+write('stipendio-netto/index.html',page('Tabelle retributive CCNL 2026: stipendio netto per livello','Tabelle retributive 2026 dei principali CCNL: minimi, RAL e netto in busta per ogni livello. Commercio, metalmeccanici, turismo e altri contratti.','/stipendio-netto/','#0f5c4d',body,[('Stipendi per CCNL',None)],[faq(qs)]))
 urls.insert(0,'/stipendio-netto/')
 exec(open('/home/claude/build/tredicesima.py').read())
 exec(open('/home/claude/build/quattordicesima.py').read())
