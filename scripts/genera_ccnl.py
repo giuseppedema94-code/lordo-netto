@@ -190,7 +190,8 @@ def pagina_ccnl(c):
             f"Con {mens_txt(mens)} mensilità.")
     uno = len(nets) == 1  # un solo livello (es. dirigenti): niente "da X a X"
     if uno:
-        desc = f"CCNL {br} 2026: minimo, RAL e netto in busta, circa {eur(nets[0])} € netti al mese. Con {mens_txt(mens)} mensilità."
+        title = f"Stipendio netto CCNL {br} 2026: minimo e RAL"
+        desc = f"CCNL {br} 2026: minimo, RAL e netto in busta, circa {eur(nets[0])} € netti al mese con {mens_txt(mens)} mensilità. Calcolo con IRPEF, INPS e addizionali."
     faq = [
         (f"Quanto si prende netto con il CCNL {br} nel 2026?",
          f"Con i minimi in vigore il netto in busta va da circa {eur(nets[lo])} € al mese ({c['livelli'][lo][0]}) a circa {eur(nets[hi])} € "
