@@ -216,3 +216,13 @@ Build da sorgenti ancora non allineata (328 file): annullata.
 Fatto (su main, in build/gen_html.py e scripts/genera_ccnl.py):
 - Indice CCNL: title "Tabelle retributive CCNL 2026: stipendio netto per livello", description e lead con "tabelle retributive" (ricerca "tabelle retributive ccnl 2026", SERP debole).
 - Dirigenti industria, terziario, ABI: title "Stipendio netto CCNL Dirigenti … 2026: minimo e RAL" al posto di "per livello" (livello unico), H1 senza "tutti i livelli", description Dirigenti industria a 145 caratteri. llms.txt allineato, lastmod in sitemap, IndexNow.
+
+## 2026-12-12
+Ricerche (WebSearch, 14 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore ignorato dal tool). Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscomania, lazio.cgil, lexplain, partitaiva, fiscoetasse, stipendionettocalcolatore, nettostipendio, ipsoa; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, namirial, ahv-iv.ch; costo azienda: indeed, randstad, qonto; busta paga: randstad, quotidiano.net, partitaiva; turismo: randstad, businessonline, ilccnl; colf: money.it, jooble, informazionefiscale; RAL netto 30000: stipendionettocalcolatore, nettostipendio, dequo; tabelle retributive: regione.piemonte, fiscoetasse, ilccnl; infermiere: randstad, money.it, ticonsiglio (nessun CCNL sanità sul sito).
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Commercio IV, Metalmeccanici, docenti, costo colf: nessun avviso, dati strutturati validi.
+
+Build da sorgenti ancora non allineata (328 file diversi da main, regressioni su home): annullata.
+
+Fatto (su main, data/livelli-testi.json + scripts/testi_livelli.py):
+- 8 pagine livello Commercio (Quadro, I-VII): chi rientra nel livello, profili dell'art. 113, scatti (art. 205, 10 triennali, importi per livello), 14ª (art. 221), passaggio dal 5° al 4° dopo 18 mesi, confronto con i livelli vicini, 2 FAQ in più per pagina anche in JSON-LD. Da circa 430 a circa 780 parole. Fonte: testo consolidato CNEL H011. lastmod in sitemap, IndexNow (200).
