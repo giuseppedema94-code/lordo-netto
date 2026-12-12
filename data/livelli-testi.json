@@ -212,5 +212,241 @@
    "testo": "Accordo di rinnovo del CCNL Dirigenti terziario del 5 novembre 2025, artt. 3-6 e 15 (PDF)",
    "url": "https://www.ucer.camcom.it/api/amministrazione-trasparente/personale/pdf/20251105_accordo-rinnovo-ccnl-dirigenti.pdf"
   }
+ },
+ "stipendio-netto/commercio-terziario/quadro": {
+  "sigla": "Commercio",
+  "titolo": "Chi è quadro nel CCNL Commercio",
+  "paragrafi": [
+   "È la categoria sopra il 1° livello, prevista dalla legge 190 del 1985. Ci sono i lavoratori, esclusi i dirigenti, che svolgono in modo continuativo funzioni direttive importanti per gli obiettivi dell'impresa.",
+   "Due le strade: avere poteri decisionali e responsabilità di gestione, anche nel coordinare persone e risorse in settori complessi; oppure seguire con autonomia e alta specializzazione progetti rilevanti, dalla fattibilità alla realizzazione, rispondendo dei risultati. Il contratto non elenca profili tipici per i quadri, che hanno in più un'indennità di funzione.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al quadri vale 25,46 € lordi al mese, fino a dieci scatti, cioè 254,60 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al quadri Commercio?",
+    "25,46 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (254,60 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Che differenza c'è tra quadro e 1° livello nel Commercio?",
+    "Il 1° livello dirige l'esecuzione e sovrintende a un'unità produttiva o a una funzione. Il quadro ha in più funzioni direttive di rilevante importanza per gli obiettivi dell'impresa, con poteri decisionali e responsabilità di gestione, oppure guida progetti strategici con elevata specializzazione."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  }
+ },
+ "stipendio-netto/commercio-terziario/i-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 1° livello",
+  "paragrafi": [
+   "Al 1° livello ci sono i lavoratori con funzioni ad alto contenuto professionale, anche con responsabilità di direzione esecutiva: sovrintendono a un'unità produttiva o a una funzione organizzativa con iniziativa e autonomia operativa.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 1° livello vale 24,84 € lordi al mese, fino a dieci scatti, cioè 248,40 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 1° livello Commercio?",
+    "24,84 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (248,40 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Il gerente di un supermercato che livello ha nel Commercio?",
+    "Il contratto mette al 1° livello il gestore o gerente di negozio, di filiale o di supermercato alimentare, anche dentro un grande magazzino."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "capo servizio o capo ufficio tecnico, amministrativo, commerciale, marketing o legale",
+   "capo centro EDP responsabile dei sistemi informativi",
+   "gestore o gerente di negozio, filiale o supermercato alimentare",
+   "product manager",
+   "esperto di sviluppo organizzativo"
+  ]
+ },
+ "stipendio-netto/commercio-terziario/ii-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 2° livello",
+  "paragrafi": [
+   "Al 2° livello ci sono i lavoratori di concetto con compiti autonomi sul piano operativo o con funzioni di coordinamento e controllo, e chi svolge attività creativa in una professionalità tecnica o scientifica.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 2° livello vale 22,83 € lordi al mese, fino a dieci scatti, cioè 228,30 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 2° livello Commercio?",
+    "22,83 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (228,30 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Il capo reparto che livello ha nel CCNL Commercio?",
+    "Il capo reparto o capo settore è tra i profili del 2° livello, insieme al cassiere principale che coordina più casse e al consegnatario responsabile di magazzino."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "ispettore",
+   "cassiere principale che sovrintende a più casse",
+   "propagandista scientifico",
+   "capo reparto o capo settore",
+   "contabile con mansioni di concetto",
+   "segretario di direzione con mansioni di concetto",
+   "consegnatario responsabile di magazzino"
+  ]
+ },
+ "stipendio-netto/commercio-terziario/iii-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 3° livello",
+  "paragrafi": [
+   "Al 3° livello ci sono i lavoratori di concetto che hanno bisogno di particolari conoscenze tecniche e di adeguata esperienza, e gli specializzati provetti che lavorano con autonomia operativa.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 3° livello vale 21,95 € lordi al mese, fino a dieci scatti, cioè 219,50 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 3° livello Commercio?",
+    "21,95 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (219,50 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Il commesso può essere al 3° livello del Commercio?",
+    "Sì, se è un commesso specializzato provetto, anche nell'alimentare, o un commesso stimatore di gioielleria. Il commesso alla vendita al pubblico è invece al 4° livello."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "disegnatore tecnico",
+   "vetrinista",
+   "commesso stimatore di gioielleria",
+   "ottico diplomato",
+   "addetto alle pratiche doganali",
+   "commesso specializzato provetto, anche alimentare",
+   "macellaio specializzato provetto",
+   "operaio specializzato provetto"
+  ]
+ },
+ "stipendio-netto/commercio-terziario/iv-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 4° livello",
+  "paragrafi": [
+   "Al 4° livello ci sono i lavoratori che eseguono compiti operativi, anche di vendita, con le operazioni collegate, e chi fa lavori che richiedono conoscenze tecniche specifiche e capacità pratiche.",
+   "Qui arrivano anche, dopo i primi 18 mesi al 5° livello, gli addetti alle operazioni ausiliarie alla vendita nei self-service, gli addetti ai magazzini di smistamento e gli addetti alla vendita a distanza o all'e-commerce.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 4° livello vale 20,66 € lordi al mese, fino a dieci scatti, cioè 206,60 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 4° livello Commercio?",
+    "20,66 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (206,60 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Commessa e cassiera che livello hanno nel CCNL Commercio?",
+    "Il commesso alla vendita al pubblico e il cassiere comune sono al 4° livello. Il cassiere principale che coordina più casse è al 2°, il commesso specializzato provetto al 3°."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "commesso alla vendita al pubblico",
+   "cassiere comune",
+   "magazziniere, anche con funzioni di vendita",
+   "contabile d'ordine e addetto all'amministrazione del personale",
+   "estetista",
+   "pompista specializzato",
+   "operaio specializzato"
+  ]
+ },
+ "stipendio-netto/commercio-terziario/v-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 5° livello",
+  "paragrafi": [
+   "Al 5° livello ci sono i lavori qualificati che richiedono normali conoscenze e adeguate capacità pratiche.",
+   "Per alcuni profili è un livello di ingresso: l'aiutante commesso resta al 5° per 18 mesi; gli addetti alle operazioni ausiliarie alla vendita nei self-service (dark store compresi), ai magazzini di smistamento e alla vendita a distanza o all'e-commerce ci restano per i primi 18 mesi, poi passano al 4°.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 5° livello vale 20,30 € lordi al mese, fino a dieci scatti, cioè 203,00 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 5° livello Commercio?",
+    "20,30 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (203,00 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Dopo quanto si passa dal 5° al 4° livello nel Commercio?",
+    "Per l'aiutante commesso, l'addetto alle operazioni ausiliarie alla vendita nei self-service, l'addetto ai magazzini di smistamento e l'addetto all'e-commerce il contratto prevede 18 mesi al 5° livello, poi il 4°. Per gli altri profili del 5° non c'è un passaggio automatico."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "fatturista",
+   "preparatore di commissioni",
+   "archivista, protocollista, addetto al data entry",
+   "addetto al centralino o al contact center",
+   "aiuto commesso",
+   "conducente di veicoli fino a 3,5 tonnellate",
+   "operaio qualificato"
+  ]
+ },
+ "stipendio-netto/commercio-terziario/vi-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 6° livello",
+  "paragrafi": [
+   "Al 6° livello ci sono i lavori che richiedono semplici conoscenze pratiche.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 6° livello vale 19,73 € lordi al mese, fino a dieci scatti, cioè 197,30 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 6° livello Commercio?",
+    "19,73 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (197,30 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Il magazziniere è al 6° livello del Commercio?",
+    "No: il magazziniere è al 4° livello. Al 6° ci sono l'addetto al carico e scarico, l'imballatore e il fattorino."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "fattorino e portapacchi",
+   "imballatore",
+   "addetto al carico e scarico",
+   "custode, portiere, usciere",
+   "dimostratore",
+   "pompista comune senza responsabilità di cassa",
+   "operaio comune"
+  ]
+ },
+ "stipendio-netto/commercio-terziario/vii-livello": {
+  "sigla": "Commercio",
+  "titolo": "Chi è inquadrato al 7° livello",
+  "paragrafi": [
+   "Il 7° è il livello più basso della scala: ci sono le mansioni di pulizia o equivalenti.",
+   "Per ogni tre anni nella stessa azienda o nello stesso gruppo matura uno scatto di anzianità: al 7° livello vale 19,47 € lordi al mese, fino a dieci scatti, cioè 194,70 € al mese dopo trent'anni. L'aumento parte dal primo giorno del mese dopo il triennio e non può essere assorbito da aumenti di merito. La quattordicesima si paga il 1° luglio ed è pari a una mensilità della retribuzione di fatto di giugno."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al 7° livello Commercio?",
+    "19,47 € lordi al mese ogni tre anni nella stessa azienda, per un massimo di dieci scatti (194,70 € al mese in tutto). Gli importi sono fermi dal 1990 e i rinnovi non li hanno aumentati."
+   ],
+   [
+    "Qual è lo stipendio minimo nel CCNL Commercio?",
+    "Il minimo più basso è quello del 7° livello, che vale per gli addetti alle pulizie e i garzoni. Sopra c'è il 6°, con fattorini, imballatori e addetti al carico e scarico."
+   ]
+  ],
+  "fonte": {
+   "testo": "Testo del CCNL Terziario Confcommercio aggiornato al rinnovo del 22/3/2024 (codice CNEL H011), artt. 113, 122, 205 e 221",
+   "url": "https://portoantico.it/pubdocs/amministrazione-trasparente/files/terziario-confcommercio-h011.pdf"
+  },
+  "profili": [
+   "addetto alle pulizie, anche con mezzi meccanici",
+   "garzone"
+  ]
  }
 }

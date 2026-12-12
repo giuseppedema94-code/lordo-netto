@@ -9,6 +9,9 @@ Non fatte, manca una fonte ufficiale leggibile:
 - Gas-Acqua: declaratorie art. 18 non trovate su fonti ufficiali.
 Sitemap: nessuna pagina tolta.
 
+## 2026-12-12
+Fatte (8): Commercio Quadro, I-VII (classificazione art. 113, quadri art. 122, scatti art. 205, 14ª art. 221; testo consolidato CNEL H011 aggiornato al rinnovo 22/3/2024, PDF su portoantico.it; il testo unico Confcommercio 2026 non era scaricabile da qui).
+
 ## Prossimi passi
 - Tessile 1, 4, 5 e Gas-Acqua 3: cercare il PDF del CCNL su siti dei sindacati firmatari o CNEL.
-- Poi Commercio e Metalmeccanici (livelli più cercati).
+- Metalmeccanici (livelli più cercati); verificare i numeri d'articolo Commercio sul testo unico Confcommercio 2026.
