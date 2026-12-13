@@ -448,5 +448,212 @@
    "addetto alle pulizie, anche con mezzi meccanici",
    "garzone"
   ]
+ },
+ "stipendio-netto/metalmeccanici/d1-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello D1 (ruoli operativi)",
+  "paragrafi": [
+   "Al livello D1 ci sono i lavoratori che svolgono attività produttive, amministrative o di servizio elementari, su poche posizioni di lavoro e secondo istruzioni definite. Il contratto non chiede conoscenze professionali specifiche, solo competenze digitali, aritmetiche e di comunicazione di base.",
+   "È il livello d'ingresso: corrisponde alla vecchia 2ª categoria (la 1ª è stata eliminata dal 1° giugno 2021). Il passaggio al D2 è previsto dopo 18 mesi per chi ha la qualifica di impiegato, entro 18 mesi per gli operai inseriti in figure su più livelli (9 mesi con un corso professionale di livello EQF 3) e dopo 36 mesi per gli addetti alle linee a catena o a cadenza. Chi arriva da una scuola professionale con il titolo di studio entra in D2 dopo 3 mesi.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello D1 vale 21,59 € lordi al mese, cioè 107,95 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "Dopo quanto si passa dal D1 al D2 nel CCNL Metalmeccanici?",
+    "Dipende dal caso: 3 mesi per chi ha un titolo di scuola professionale, entro 18 mesi per gli operai inseriti in figure su più livelli (9 con un corso professionale di livello EQF 3), 18 mesi per gli impiegati, 36 mesi per gli addetti alle linee a catena o a cadenza."
+   ],
+   [
+    "A quale vecchia categoria corrisponde il livello D1?",
+    "Alla 2ª categoria. Dal 1° giugno 2021 la 1ª categoria non esiste più e chi vi era inquadrato è passato al D1."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/d2-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello D2 (ruoli operativi)",
+  "paragrafi": [
+   "Al livello D2 ci sono i lavoratori che, con limitata autonomia, svolgono attività produttive, tecniche, amministrative o di servizio ordinarie in un'area di lavoro definita. Applicano istruzioni e procedure usando strumenti e sistemi, anche digitali, già impostati.",
+   "Possono fare piccoli interventi di regolazione e manutenzione e segnalano avanzamenti e anomalie con rapporti predefiniti. Corrisponde alla vecchia 3ª categoria ed è il livello a cui arriva chi parte dal D1.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello D2 vale 25,05 € lordi al mese, cioè 125,25 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "A quale vecchia categoria corrisponde il livello D2 Metalmeccanici?",
+    "Alla 3ª categoria del sistema in vigore fino al 31 maggio 2021."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello D2?",
+    "25,05 € lordi al mese ogni due anni nella stessa azienda, fino a 5 scatti: 125,25 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/c1-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello C1 (ruoli tecnico specifici)",
+  "paragrafi": [
+   "Al livello C1 ci sono i lavoratori con le caratteristiche del D2 che svolgono le attività della propria area con autonomia riconosciuta, sanno fare diagnosi tecniche e lavorano in gruppo.",
+   "Fanno da collegamento operativo, non gerarchico, dentro il team e con i team vicini, affiancano i colleghi nella formazione e propongono piccole modifiche. Corrisponde alla vecchia 3ª categoria super.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello C1 vale 25,05 € lordi al mese, cioè 125,25 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "A quale vecchia categoria corrisponde il livello C1 Metalmeccanici?",
+    "Alla 3ª categoria super."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello C1?",
+    "25,05 € lordi al mese ogni due anni, lo stesso importo del D2, fino a 5 scatti: 125,25 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/c2-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello C2 (ruoli tecnico specifici)",
+  "paragrafi": [
+   "Al livello C2 ci sono i lavoratori che, con normale autonomia nella scelta dei procedimenti, svolgono attività ricorrenti, complesse e di elevata precisione. Devono conoscere bene la tecnologia del proprio lavoro e saper leggere istruzioni, disegni e schemi.",
+   "Possono guidare un gruppo di altri lavoratori e trattano con altre funzioni aziendali, clienti e fornitori. Corrisponde alla vecchia 4ª categoria. Qui entra chi viene assunto come impiegato con un diploma quinquennale di scuola superiore: dopo 24 mesi di attività legata al diploma passa al C3.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello C2 vale 26,75 € lordi al mese, cioè 133,75 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "Con il diploma che livello si ha nel CCNL Metalmeccanici?",
+    "Un impiegato con diploma quinquennale di scuola superiore entra al C2, se svolge attività legate al diploma, e passa al C3 dopo 24 mesi di permanenza ininterrotta."
+   ],
+   [
+    "A quale vecchia categoria corrisponde il livello C2?",
+    "Alla 4ª categoria."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/c3-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello C3 (ruoli tecnico specifici)",
+  "paragrafi": [
+   "Al livello C3 ci sono i lavoratori responsabili dello svolgimento e dei risultati di attività produttive, tecniche, amministrative o di servizio, con autonomia di iniziativa quando il processo cambia. Possono guidare e controllare squadre di altri lavoratori.",
+   "Affrontano da soli lavori complessi anche non ricorrenti, fanno diagnosi e scelgono metodi e strumenti entro direttive generali. Corrisponde alla vecchia 5ª categoria. Qui entra chi viene assunto come impiegato con laurea, anche triennale, o diploma ITS, se svolge attività legate al titolo; ci arriva anche il diplomato dopo 24 mesi al C2.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello C3 vale 29,64 € lordi al mese, cioè 148,20 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "Con la laurea che livello si ha nel CCNL Metalmeccanici?",
+    "L'impiegato laureato, anche con laurea triennale, o con diploma ITS entra al livello C3 se svolge attività legate al titolo di studio."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello C3?",
+    "29,64 € lordi al mese ogni due anni nella stessa azienda, fino a 5 scatti: 148,20 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/b1-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello B1 (ruoli specialistici e gestionali)",
+  "paragrafi": [
+   "Al livello B1 ci sono i lavoratori che, in funzioni importanti o aree specialistiche, svolgono attività di elevato livello tecnico con ampia autonomia operativa e responsabilità dei risultati. La competenza viene da percorsi lunghi di esperienza e formazione.",
+   "Guidano e coordinano un gruppo di altri lavoratori, propongono e realizzano modifiche ai processi e usano la lingua straniera del contesto di lavoro. Corrisponde alla vecchia 5ª categoria super.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello B1 vale 32,43 € lordi al mese, cioè 162,15 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "A quale vecchia categoria corrisponde il livello B1 Metalmeccanici?",
+    "Alla 5ª categoria super."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello B1?",
+    "32,43 € lordi al mese ogni due anni, fino a 5 scatti: 162,15 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/b2-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello B2 (ruoli specialistici e gestionali)",
+  "paragrafi": [
+   "Al livello B2 ci sono lavoratori direttivi con competenze specialistiche rilevanti per l'azienda. Entro direttive generali hanno responsabilità autonoma di unità o progetti e gestiscono le risorse assegnate, anche sul piano economico.",
+   "Coordinano attività complesse, scelgono metodi e strumenti, curano la crescita dei collaboratori e rappresentano la propria area nei progetti con altre funzioni. Corrisponde alla vecchia 6ª categoria.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello B2 vale 36,41 € lordi al mese, cioè 182,05 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "A quale vecchia categoria corrisponde il livello B2 Metalmeccanici?",
+    "Alla 6ª categoria."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello B2?",
+    "36,41 € lordi al mese ogni due anni, fino a 5 scatti: 182,05 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/b3-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello B3 (ruoli specialistici e gestionali)",
+  "paragrafi": [
+   "Al livello B3 ci sono i lavoratori che, oltre alle caratteristiche del B2, gestiscono o supervisionano funzioni, servizi, reparti produttivi o progetti fondamentali per l'azienda. Hanno alta specializzazione, formazione avanzata e gestiscono problemi non prevedibili, anche negoziando in autonomia.",
+   "Organizzano i processi di innovazione tecnica e organizzativa e contribuiscono ai progetti di investimento. Corrisponde alla vecchia 7ª categoria ed è l'ultimo livello prima dei quadri.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello B3 vale 40,96 € lordi al mese, cioè 204,80 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "A quale vecchia categoria corrisponde il livello B3 Metalmeccanici?",
+    "Alla 7ª categoria."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello B3?",
+    "40,96 € lordi al mese ogni due anni, lo stesso importo dei quadri, fino a 5 scatti: 204,80 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
+ },
+ "stipendio-netto/metalmeccanici/a1-livello": {
+  "sigla": "Metalmeccanici",
+  "titolo": "Chi è inquadrato al livello A1 (ruoli di gestione del cambiamento e innovazione)",
+  "paragrafi": [
+   "Al livello A1 ci sono i quadri: con continuità e limitate deleghe di poteri, presidiano aree specialistiche importanti e guidano servizi, unità o progetti anche grandi e strategici, coordinando funzioni diverse e gestendo persone, tecnologie e costi del proprio perimetro.",
+   "Propongono obiettivi e contribuiscono a definire quelli generali dell'impresa. Corrisponde alla vecchia 8ª categoria quadri. Per i quadri il contratto prevede anche la responsabilità dell'azienda per i danni causati per colpa nel lavoro, l'assistenza legale nei procedimenti legati alle funzioni e la formazione professionale.",
+   "Ogni due anni nella stessa azienda o nello stesso gruppo matura un aumento periodico di anzianità, fino a 5 bienni: al livello A1 vale 40,96 € lordi al mese, cioè 204,80 € dopo dieci anni. Non può essere assorbito da aumenti di merito e parte dal primo giorno del mese dopo il biennio. La tredicesima si paga alla vigilia di Natale; il contratto non prevede la quattordicesima."
+  ],
+  "faq": [
+   [
+    "A1 Metalmeccanici è un quadro?",
+    "Sì. Il livello A1 è riservato ai lavoratori con qualifica di quadro e corrisponde alla vecchia 8ª categoria."
+   ],
+   [
+    "Quanto vale uno scatto di anzianità al livello A1?",
+    "40,96 € lordi al mese ogni due anni, fino a 5 scatti: 204,80 € al mese in tutto."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
+   "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
+  }
  }
 }
