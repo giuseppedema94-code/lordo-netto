@@ -226,3 +226,13 @@ Build da sorgenti ancora non allineata (328 file diversi da main, regressioni su
 
 Fatto (su main, data/livelli-testi.json + scripts/testi_livelli.py):
 - 8 pagine livello Commercio (Quadro, I-VII): chi rientra nel livello, profili dell'art. 113, scatti (art. 205, 10 triennali, importi per livello), 14ª (art. 221), passaggio dal 5° al 4° dopo 18 mesi, confronto con i livelli vicini, 2 FAQ in più per pagina anche in JSON-LD. Da circa 430 a circa 780 parole. Fonte: testo consolidato CNEL H011. lastmod in sitemap, IndexNow (200).
+
+## 2026-12-13
+Ricerche (WebSearch, 14 query + marchio + site:): stipendioccnl.it ancora assente in tutte, anche sul marchio; site: 0 risultati (operatore ignorato dal tool). Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscomania, lazio.cgil, lexplain, fiscoetasse, partitaiva, stipendionettocalcolatore, ipsoa, dottrinalavoro; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, ahv-iv.ch, finom, fiscozen; costo azienda: indeed, randstad, qonto; tredicesima: quifinanza, money.it, pmi.it; 30000 lordi: nettocalc, money.it, stipendionettocalcolatore; busta paga: fiscoetasse, pmi.it, quotidiano.net; tabelle retributive: fiscoetasse, regione.piemonte, ilccnl; colf: money.it, jooble, investireoggi; turismo: randstad, businessonline, filcams.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Metalmeccanici, Metalmeccanici C3/A1/D1, Commercio IV, Turismo, netto a lordo, RAL 30.000: nessun avviso, salvo title D1 a 61 caratteri (non toccato).
+
+Build da sorgenti ancora non allineata (328 file diversi da main): annullata.
+
+Fatto (su main, data/livelli-testi.json + scripts/testi_livelli.py):
+- 9 pagine livello Metalmeccanici (D1-A1): declaratoria del livello, campo di responsabilità, vecchia categoria corrispondente, regole di ingresso (D1→D2, diploma C2→C3 dopo 24 mesi, laurea/ITS C3), aumenti periodici biennali (art. 6, max 5, importi per livello), tredicesima (art. 7), confronto con i livelli vicini, 2 FAQ in più per pagina anche in JSON-LD. Da circa 550 a circa 830 parole visibili. Fonte: testo del CCNL 22/11/2025 (PDF FIM CISL, letto con OCR). lastmod in sitemap, IndexNow.
