@@ -236,3 +236,13 @@ Build da sorgenti ancora non allineata (328 file diversi da main): annullata.
 
 Fatto (su main, data/livelli-testi.json + scripts/testi_livelli.py):
 - 9 pagine livello Metalmeccanici (D1-A1): declaratoria del livello, campo di responsabilità, vecchia categoria corrispondente, regole di ingresso (D1→D2, diploma C2→C3 dopo 24 mesi, laurea/ITS C3), aumenti periodici biennali (art. 6, max 5, importi per livello), tredicesima (art. 7), confronto con i livelli vicini, 2 FAQ in più per pagina anche in JSON-LD. Da circa 550 a circa 830 parole visibili. Fonte: testo del CCNL 22/11/2025 (PDF FIM CISL, letto con OCR). lastmod in sitemap, IndexNow.
+
+## 2026-12-13 (seconda esecuzione, sera)
+Ricerche (WebSearch, 14 query + marchio + site:): nessuna variazione, stipendioccnl.it assente ovunque, anche sul marchio; site: 0 risultati. Concorrenti come al mattino; turismo: restworld, jooble, businessonline, ilgiorno; 1500 netti: businessonline, partitaiva, fiscoetasse, fiscozen.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Metalmeccanici C3, Commercio IV, Turismo 4, Vigilanza: nessun avviso, 2 blocchi JSON-LD per pagina. Pagine livello Turismo ferme a circa 430 parole: testo del CCNL (Federalberghi/Filcams) non raggiungibile dal fetch, rimandato.
+
+Build da sorgenti ancora non allineata (328 file diversi da main): annullata.
+
+Fatto (su main, scripts/link_regole.py, copia in build/):
+- 57 pagine livello di Commercio, Alimentare, Logistica, Metalmeccanici, Studi professionali, Vigilanza: blocco "Regole del CCNL …" con link a periodo di prova, ferie e permessi, preavviso, comporto dello stesso contratto (prima nessun link dalle pagine livello). Indice Vigilanza: link mancante al periodo di prova. lastmod in sitemap, IndexNow (200).
