@@ -246,3 +246,13 @@ Build da sorgenti ancora non allineata (328 file diversi da main): annullata.
 
 Fatto (su main, scripts/link_regole.py, copia in build/):
 - 57 pagine livello di Commercio, Alimentare, Logistica, Metalmeccanici, Studi professionali, Vigilanza: blocco "Regole del CCNL …" con link a periodo di prova, ferie e permessi, preavviso, comporto dello stesso contratto (prima nessun link dalle pagine livello). Indice Vigilanza: link mancante al periodo di prova. lastmod in sitemap, IndexNow (200).
+
+## 2026-12-14
+Ricerche (WebSearch, 14 query + marchio + site:): nessuna variazione, stipendioccnl.it assente ovunque, anche sul marchio; site: 0 risultati (operatore ignorato dal tool). Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscomania, lexplain, fiscoetasse, partitaiva, stipendionettocalcolatore, dottrinalavoro, nettostipendio; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, namirial, ahv-iv.ch; costo azienda: indeed, randstad, qonto; tredicesima: money.it, quifinanza, pmi.it, sky; 30000 lordi: nettocalc, money.it, stipendionettocalcolatore; tabelle retributive: regione.piemonte, fiscoetasse, ilccnl; busta paga: fiscoetasse, quotidiano.net, money.it; turismo: restworld, ilccnl, leggeinchiaro, businessonline; TFR: pmi.it, money.it, rivaluta, coverflex; 1500 netti: businessonline, partitaiva, money.it.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, scuola statale (+ docente II grado 0-8), Turismo (+ livello 4), netto a lordo, costo azienda, TFR: nessun avviso, 2 blocchi JSON-LD per pagina.
+
+Build da sorgenti ancora non allineata: non usata, modifiche dirette su main.
+
+Fatto (su main, scripts/hub_regole.py, copia in build/):
+- Pagine indice Preavviso, Comporto malattia, Ferie e permessi, Periodo di prova (le più sottili del sito, ora linkate da 57 pagine livello): sezione di regole generali (decorrenza e sospensione del preavviso, indennità sostitutiva, dimissioni per fatti concludenti L. 203/2024; certificato, fasce di reperibilità, indennità INPS, comporto secco/per sommatoria; ferie e malattia, maturazione in congedi; prova nei contratti a termine L. 203/2024, rinnovi D.Lgs. 104/2022) e 3 FAQ in più per pagina anche in JSON-LD. Testo nel main da circa 200 a 380-500 parole. lastmod in sitemap, IndexNow.
