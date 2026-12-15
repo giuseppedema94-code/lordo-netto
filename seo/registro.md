@@ -256,3 +256,13 @@ Build da sorgenti ancora non allineata: non usata, modifiche dirette su main.
 
 Fatto (su main, scripts/hub_regole.py, copia in build/):
 - Pagine indice Preavviso, Comporto malattia, Ferie e permessi, Periodo di prova (le più sottili del sito, ora linkate da 57 pagine livello): sezione di regole generali (decorrenza e sospensione del preavviso, indennità sostitutiva, dimissioni per fatti concludenti L. 203/2024; certificato, fasce di reperibilità, indennità INPS, comporto secco/per sommatoria; ferie e malattia, maturazione in congedi; prova nei contratti a termine L. 203/2024, rinnovi D.Lgs. 104/2022) e 3 FAQ in più per pagina anche in JSON-LD. Testo nel main da circa 200 a 380-500 parole. lastmod in sitemap, IndexNow.
+
+## 2026-12-15
+Ricerche (WebSearch, 14 query + marchio + site:): nessuna variazione, stipendioccnl.it assente ovunque, anche sul marchio; site: 0 risultati (operatore ignorato dal tool). Concorrenti stabili: money.it, pmi.it, quotidiano.net, fiscomania, lexplain, fiscoetasse, partitaiva, stipendionettocalcolatore, dottrinalavoro; docente: idealista, orizzontescuola, tecnicadellascuola; lordo netto / netto a lordo: omnicalculator, shopify, bexio, ahv-iv.ch, namirial, finom; costo azienda: indeed, randstad, qonto; tredicesima: money.it, quifinanza, pmi.it, sky; tabelle retributive: regione.piemonte, regione.lazio, fiscoetasse, ilccnl; 30000 lordi: partitaiva, money.it, nettocalc, areasosta; busta paga: fiscoetasse, quotidiano.net, pmi.it, ipsoa; turismo: restworld, jooble, businessonline, ilgiorno; TFR: money.it, pmi.it, finanza.com; 1500 netti: businessonline, partitaiva, fiscoetasse, fiscozen.
+
+claude-seo (page_checks, parse_html) su home, indice CCNL, Commercio, Multiservizi (+ livello 2), Turismo 4, Pubblici esercizi 4: nessun avviso. Controllo SEO di finish.py rifatto sulle 325 pagine di main: 0 errori, 3 avvisi (title D1, C1, B1 Metalmeccanici oltre 60 caratteri).
+
+Build da sorgenti ancora non allineata (exit 0, 0 errori, ma 328 file diversi da main): annullata.
+
+Fatto (su main, data/livelli-testi.json + scripts/testi_livelli.py):
+- 10 pagine livello Turismo (Quadro A, Quadro B, 1-7, 6 Super): chi rientra nel livello (declaratoria art. 201), profili delle aziende alberghiere, scatti (art. 158, 6 triennali, importo fisso per livello), 14ª (art. 161), confronto con i livelli vicini, 2 FAQ in più anche in JSON-LD. Da circa 430 a circa 720 parole. Fonte: testo 20/2/2010 con modifiche 18/1/2014 (copia lawinsider; testo del rinnovo 2024 non letto, da verificare se ha cambiato classificazione). lastmod in sitemap, IndexNow (200).
