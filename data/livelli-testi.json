@@ -655,5 +655,316 @@
    "testo": "CCNL Metalmeccanici Federmeccanica-Assistal del 22/11/2025, Sezione Quarta, Titolo II art. 1 (classificazione) e Titolo IV artt. 6-7",
    "url": "https://www.fim-cisl.it/wp-content/uploads/2026/09/CCNL-FedermeccanicaAssistal-2025_28.pdf"
   }
+ },
+ "stipendio-netto/turismo-alberghi/quadro-a": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al Quadro A",
+  "paragrafi": [
+   "Il Quadro A è il livello più alto del personale non dirigente. Ci sono i quadri con funzioni direttive che contribuiscono a fissare gli obiettivi dell'albergo e ne seguono l'attuazione, con autonomia decisionale e ampi poteri discrezionali sulla gestione, il coordinamento e il controllo dei vari settori e servizi.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al Quadro A vale 40,80 € lordi al mese, fino a sei scatti, cioè 244,80 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al Quadro A Turismo?",
+    "40,80 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (244,80 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il direttore d'albergo che livello ha nel CCNL Turismo?",
+    "Il direttore è il profilo tipico del Quadro A, il livello più alto sotto i dirigenti. Il vicedirettore è invece al Quadro B."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "direttore d'albergo"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/quadro-b": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al Quadro B",
+  "paragrafi": [
+   "Al Quadro B ci sono i quadri con funzioni direttive che hanno in modo continuativo la responsabilità di un'unità aziendale con una struttura organizzativa non complessa, oppure di un settore particolarmente complesso, con autonomia decisionale e operativa.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al Quadro B vale 39,25 € lordi al mese, fino a sei scatti, cioè 235,50 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al Quadro B Turismo?",
+    "39,25 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (235,50 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Food and beverage manager e room division manager che livello hanno?",
+    "Nel CCNL Turismo, per le aziende alberghiere, sono entrambi al Quadro B, insieme al vicedirettore e ai capi settore (commerciale, amministrativo, acquisti, tecnico)."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "vicedirettore",
+   "food and beverage manager",
+   "room division manager",
+   "capo settore commerciale o marketing",
+   "capo settore amministrativo o del personale",
+   "capo settore acquisti o economato",
+   "capo settore tecnico",
+   "capo centro EDP"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/1-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 1",
+  "paragrafi": [
+   "Al livello 1 ci sono i lavoratori con funzioni ad alto contenuto professionale, iniziativa e autonomia operativa, che dirigono in modo esecutivo l'attività generale o un settore importante dell'albergo, dentro le responsabilità che gli sono delegate.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 1 vale 37,70 € lordi al mese, fino a sei scatti, cioè 226,20 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 1 Turismo?",
+    "37,70 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (226,20 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il capo cuoco è al livello 1 o 2 del CCNL Turismo?",
+    "Dipende dal ruolo: il capo cuoco che coordina più cucine è al livello 1, il capo cuoco di una sola cucina al livello 2. Il sotto capo cuoco e il cuoco unico sono al livello 3."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "responsabile di ristorante",
+   "responsabile dei servizi di prenotazione",
+   "responsabile vendite centralizzate",
+   "analista sistemista",
+   "capo cuoco che coordina più cucine",
+   "responsabile che coordina ricevimento e portineria"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/2-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 2",
+  "paragrafi": [
+   "Al livello 2 ci sono i lavoratori che, seguendo le direttive generali ricevute, lavorano con iniziativa e autonomia e coordinano o controllano reparti, impianti e uffici. Il livello richiede una competenza professionale specifica.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 2 vale 36,15 € lordi al mese, fino a sei scatti, cioè 216,90 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 2 Turismo?",
+    "36,15 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (216,90 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Capo ricevimento e primo portiere che livello hanno?",
+    "Nel CCNL Turismo, aziende alberghiere, sono al livello 2, come il primo maître, il capo cuoco e la prima governante."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "capo ricevimento",
+   "primo portiere",
+   "primo maître d'hotel",
+   "capo cuoco",
+   "prima governante",
+   "assistente del direttore",
+   "capo barman",
+   "capo servizio amministrativo"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/3-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 3",
+  "paragrafi": [
+   "Al livello 3 ci sono tre gruppi: chi svolge mansioni di concetto che chiedono conoscenze tecniche ed esperienza; gli specializzati provetti che lavorano in autonomia con una preparazione approfondita, teorica o pratica; chi, con queste caratteristiche, coordina anche il lavoro di altri colleghi.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 3 vale 34,86 € lordi al mese, fino a sei scatti, cioè 209,16 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 3 Turismo?",
+    "34,86 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (209,16 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il portiere di notte che livello ha nel CCNL Turismo?",
+    "Il portiere di notte è al livello 3, come il portiere unico, il cuoco unico, il maître e la governante unica."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "segretario di ricevimento, cassa o amministrazione",
+   "portiere unico",
+   "portiere di notte",
+   "cuoco unico",
+   "sotto capo cuoco",
+   "governante unica",
+   "maître",
+   "primo barman",
+   "capo operaio"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/4-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 4",
+  "paragrafi": [
+   "Al livello 4 ci sono i lavoratori che svolgono in autonomia esecutiva mansioni amministrative, tecniche o di vendita che richiedono conoscenze specialistiche, anche quando guidano un piccolo gruppo operativo.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 4 vale 33,05 € lordi al mese, fino a sei scatti, cioè 198,30 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 4 Turismo?",
+    "33,05 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (198,30 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Chef de rang e barman che livello hanno nel CCNL Turismo?",
+    "Sono al livello 4, insieme al cuoco capo partita, al sommelier e al portiere. Il demi chef de rang è al livello 5."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "segretario",
+   "portiere (ex secondo portiere e turnante)",
+   "cuoco capo partita",
+   "chef de rang di sala o ai piani",
+   "sommelier",
+   "seconda governante",
+   "barman",
+   "operaio specializzato"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/5-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 5",
+  "paragrafi": [
+   "Al livello 5 ci sono i lavoratori con conoscenze e capacità tecnico-pratiche qualificate che svolgono compiti esecutivi per i quali servono preparazione e pratica.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 5 vale 32,54 € lordi al mese, fino a sei scatti, cioè 195,24 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 5 Turismo?",
+    "32,54 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (195,24 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il cameriere di sala che livello ha nel CCNL Turismo?",
+    "Negli alberghi la cameriera e il cameriere di sala e ai piani sono al livello 5, come il demi chef de rang. Lo chef de rang è al livello 4, il commis al 6 super."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "centralinista",
+   "autista",
+   "giardiniere",
+   "cameriera di sala e ai piani",
+   "demi chef de rang",
+   "assistente di portineria",
+   "operaio qualificato",
+   "cuoco, cameriere o barista in aziende con menu fisso e servizio semplice"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/6-super-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 6 Super",
+  "paragrafi": [
+   "Al livello 6 Super ci sono i lavoratori con capacità tecnico-pratiche adeguate, comunque acquisite, che eseguono lavori di normale complessità.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 6 Super vale 31,25 € lordi al mese, fino a sei scatti, cioè 187,50 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 6 Super Turismo?",
+    "31,25 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (187,50 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il commis di cucina è al livello 6 o 6 Super?",
+    "Il commis di cucina, sala, piani o bar è al 6 Super se è diplomato o ha già un'esperienza pluriennale. L'addetto di cucina con mansioni di supporto è al livello 6."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "commis di cucina, sala, piani o bar diplomato o con esperienza pluriennale",
+   "addetto ai servizi di camera negli esercizi a struttura complessa"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/6-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 6",
+  "paragrafi": [
+   "Al livello 6 ci sono i lavoratori che svolgono attività per le quali bastano un normale addestramento pratico e conoscenze professionali di base.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 6 vale 30,99 € lordi al mese, fino a sei scatti, cioè 185,94 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 6 Turismo?",
+    "30,99 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (185,94 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il facchino d'albergo che livello ha?",
+    "Il facchino ai piani, ai saloni o ai bagagli è al livello 6 del CCNL Turismo, come l'addetto di portineria e il lavandaio."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "addetto di cucina con mansioni di supporto",
+   "addetto al self-service, tavola calda, banco bar e sala non diplomato",
+   "addetto di portineria",
+   "cameriera ai piani",
+   "facchino ai piani, ai saloni o ai bagagli",
+   "lavandaio",
+   "garagista"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
+ },
+ "stipendio-netto/turismo-alberghi/7-livello": {
+  "sigla": "Turismo",
+  "titolo": "Chi è inquadrato al livello 7",
+  "paragrafi": [
+   "Il livello 7 è il più basso della scala. Ci sono i lavoratori che svolgono attività semplici, anche con macchine già attrezzate.",
+   "Ogni tre anni di servizio continuativo nella stessa azienda o gruppo matura uno scatto di anzianità: al livello 7 vale 30,47 € lordi al mese, fino a sei scatti, cioè 182,82 € al mese dopo diciotto anni. Lo scatto parte dal primo giorno del mese dopo il triennio. La quattordicesima si paga con lo stipendio di luglio ed è pari alla retribuzione in atto al 30 giugno; intera solo con dodici mesi di servizio prima del 1° luglio, altrimenti a ratei."
+  ],
+  "faq": [
+   [
+    "Quanto vale uno scatto di anzianità al livello 7 Turismo?",
+    "30,47 € lordi al mese ogni tre anni nella stessa azienda, fino a sei scatti (182,82 € al mese in tutto). L'importo è fisso e non segue i rinnovi dei minimi."
+   ],
+   [
+    "Il lavapiatti che livello ha nel CCNL Turismo?",
+    "Il personale di fatica e pulizia di cucina, sala, office e magazzino, dove rientra il lavapiatti, è al livello 7, il più basso della scala."
+   ]
+  ],
+  "fonte": {
+   "testo": "CCNL Turismo del 20/2/2010 con le modifiche dell'accordo del 18/1/2014, artt. 158, 161 e 201 (copia del testo consultata)",
+   "url": "https://www.lawinsider.com/it/contracts/CpDF267UKb"
+  },
+  "profili": [
+   "addetto a fatica e pulizie in sala, cucina, office e magazzino",
+   "vestiarista",
+   "addetto al mangano e alla stiratura con macchine automatiche",
+   "commissioniere"
+  ],
+  "profili_intro": "Esempi di profili delle aziende alberghiere in questo livello:"
  }
 }
