@@ -266,3 +266,29 @@ Build da sorgenti ancora non allineata (exit 0, 0 errori, ma 328 file diversi da
 
 Fatto (su main, data/livelli-testi.json + scripts/testi_livelli.py):
 - 10 pagine livello Turismo (Quadro A, Quadro B, 1-7, 6 Super): chi rientra nel livello (declaratoria art. 201), profili delle aziende alberghiere, scatti (art. 158, 6 triennali, importo fisso per livello), 14ª (art. 161), confronto con i livelli vicini, 2 FAQ in più anche in JSON-LD. Da circa 430 a circa 720 parole. Fonte: testo 20/2/2010 con modifiche 18/1/2014 (copia lawinsider; testo del rinnovo 2024 non letto, da verificare se ha cambiato classificazione). lastmod in sitemap, IndexNow (200).
+
+# Controllo settimanale (domenica)
+
+## stipendioccnl.it
+
+### 2026-12-27
+Dati Search Console (mail "I tuoi siti", 18-24/12): 17 impressioni (-45% sulla settimana prima), 0 clic, posizione media 13,9; tutte sulla home. Settimana 13-19/12: 24 impressioni, posizione 35,2. Contesto 16-22/12: 18 impressioni. Indicizzazione: nessuna mail di lunedì con l'elenco questa settimana; ultimo dato noto 1 pagina indicizzata sulle prime 60 della sitemap, 55 "scansionate ma non indicizzate". Google: core update di dicembre concluso (stampa di settore), nessun nuovo aggiornamento noto nella settimana.
+
+Diagnosi (script su main, testo dentro <main> senza script, 5-grammi con numeri normalizzati):
+- Canonical e robots corretti su tutte le pagine CCNL e livello (canonical a sé stessa, index, follow); robots.txt aperto; sitemap 325 URL.
+- Il testo utile è nell'HTML statico (tabelle e FAQ visibili senza JavaScript).
+- Link interni: ogni pagina CCNL ha 284-325 link in entrata (barra e indici).
+- Somiglianza: pagine CCNL in media 0,31 (max 0,73), circa 480 parole. Pagine livello: nei CCNL senza testo proprio quasi identiche tra loro (Edilizia 1,00, Multiservizi 0,94, Tessile e Gas-Acqua 0,90, UNEBA e Pubblici esercizi 0,89, Scuola statale 0,87, Credito ABI, Servizi ambientali, Cooperative 0,84); con testo proprio molto meno (Commercio e Metalmeccanici 0,31, Alimentare 0,29, Turismo 0,67).
+- Ipotesi più probabile: troppe pagine livello quasi duplicate (circa 200 su 325 URL) su un sito nuovo; Google scansiona e scarta. Proposta per il titolare: accorpare le pagine livello dei CCNL a somiglianza ≥0,84 nella pagina del CCNL (vedi rapporto).
+
+Build da sorgenti ancora disallineata da main (328 file diversi): annullata, modifiche su main con script.
+
+Fatto (su main, scripts/guida_ccnl.py, copia in build/):
+- Pagine CCNL Commercio e Metalmeccanici: sezione "Che livello hai" con tabella per livello (chi rientra, esempi di profili, importo dello scatto/aumento periodico) e regole su scatti, mensilità, livelli di ingresso. Dati solo da data/livelli-testi.json (già verificati sui testi dei CCNL). lastmod in sitemap, IndexNow.
+
+## comparaoffertelucegas.it
+
+### 2026-12-27
+Dati (mail 26/12, periodo 18-24/12): 111 impressioni (-86% sulla stessa settimana di inizio dicembre), 2 clic, posizione media 67,5. Contesto 16-22/12: 104 impressioni, 2 clic, posizione 65. Settimana 13-19/12: 399 impressioni, 1 clic, posizione 55. Pagine: home 46, offerte-enel 26, offerte-edison 10, offerte-luce-prezzo-fisso 6 (6ª posizione). Indicizzazione: dato non aggiornato (ultimo 34 su 44).
+
+Repo non collegato a questa esecuzione (accesso GitHub negato): solo controlli in sola lettura su un clone. 46 pagine: nessun link interno rotto, title e description tutti unici; dati luce, gas, dual, PUN aggiornati oggi; indici.json con PUN/PSV fino a novembre 2026 (normale, il mese di dicembre arriva a gennaio). Esito delle GitHub Actions non leggibile. Lavoro SEO già fatto da un'altra sessione il 25-26/12 (confronto col mercato nelle pagine fornitore, link interni, sitemap). Nessuna modifica.
