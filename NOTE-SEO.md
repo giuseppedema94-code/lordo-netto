@@ -15,3 +15,6 @@ Fatte (8): Commercio Quadro, I-VII (classificazione art. 113, quadri art. 122, s
 ## Prossimi passi
 - Tessile 1, 4, 5 e Gas-Acqua 3: cercare il PDF del CCNL su siti dei sindacati firmatari o CNEL.
 - Metalmeccanici (livelli più cercati); verificare i numeri d'articolo Commercio sul testo unico Confcommercio 2026.
+
+## 2026-12-27
+Pagine CCNL Commercio e Metalmeccanici: guida "Che livello hai" (chi rientra, esempi di profili, scatto per livello) e regole su scatti, mensilità e livelli di ingresso. Dati presi da `data/livelli-testi.json`, applicati da `scripts/guida_ccnl.py` (blocco tra `<!--gc-->` e `<!--/gc-->`). Va rilanciato dopo ogni rigenerazione delle pagine CCNL.
